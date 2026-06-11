@@ -1,3 +1,5 @@
 outputs/rendered_*
+outputs/*.docx
+outputs/*.pdf
 __pycache__/
 *.pyc

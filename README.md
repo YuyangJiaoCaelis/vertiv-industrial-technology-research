@@ -17,8 +17,6 @@ The project converts public company evidence into:
 
 ## Current Outputs
 
-- `outputs/Vertiv_Single_Stock_Industrial_Technology_Note.pdf`
-- `outputs/Vertiv_Single_Stock_Industrial_Technology_Note.docx`
 - `outputs/Vertiv_Single_Stock_Industrial_Technology_Note.md`
 - `outputs/vertiv_driver_summary.csv`
 - `outputs/vertiv_scenario_table.csv`
@@ -26,11 +24,19 @@ The project converts public company evidence into:
 
 ## How To Run
 
+Install dependencies:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+Generate outputs:
+
 ```bash
 python3 src/build_vertiv_single_stock_note.py
 ```
 
-The script reads `data/vertiv_financial_inputs.csv`, calculates driver metrics and scenarios, writes CSV outputs, builds a chart, then generates the Markdown and DOCX research note.
+The script reads `data/vertiv_financial_inputs.csv`, calculates driver metrics and scenarios, writes CSV outputs, builds a chart, then generates the Markdown note. It also creates a local DOCX version for offline review; the repository keeps the public Markdown/CSV/PNG artifacts under version control.
 
 ## Scope Boundaries
 
