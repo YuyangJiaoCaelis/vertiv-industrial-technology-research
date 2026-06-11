@@ -1,0 +1,3 @@
+outputs/rendered_*
+__pycache__/
+*.pyc
