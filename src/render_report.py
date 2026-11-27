@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 from reportlab.lib import colors
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib.pagesizes import A4
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Preformatted
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Preformatted, KeepTogether
 
 
 def render(source, destination):
@@ -194,7 +194,7 @@ def render(source, destination):
             ):
                 paragraph.append(lines[i].strip())
                 i += 1
-            story.append(Paragraph(inline(" ".join(paragraph)), styles["ReportBody"]))
+            story.append(KeepTogether([Paragraph(inline(" ".join(paragraph)), styles["ReportBody"])]))
 
     def page(canvas, doc):
         canvas.saveState()

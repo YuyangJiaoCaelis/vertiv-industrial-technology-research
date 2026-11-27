@@ -19,172 +19,137 @@ endobj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://s205.q4cdn.com/554782763/files/doc_financials/2026/q1/Vertiv-First-Quarter-2026-Earnings-Release.pdf)
->> /Border [ 0 0 0 ] /Rect [ 131.926 409.6898 179.7745 422.2898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 102.19 424.2898 150.0385 436.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf)
->> /Border [ 0 0 0 ] /Rect [ 185.6125 409.6898 305.827 422.2898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 155.8765 424.2898 276.091 436.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/quarterly_forecasts.csv)
->> /Border [ 0 0 0 ] /Rect [ 221.8375 164.5898 294.193 177.1898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 221.8375 193.7898 294.193 206.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 31 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 30 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/one_factor_sensitivity.csv)
+>> /Border [ 0 0 0 ] /Rect [ 298.876 97.18976 385.2175 109.7898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R ] /Contents 26 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
 
 >> /Type /Page
->>
-endobj
-8 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/one_factor_sensitivity.csv)
->> /Border [ 0 0 0 ] /Rect [ 139.549 765.6898 225.8905 778.2898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://s205.q4cdn.com/554782763/files/doc_financials/2026/q1/Vertiv-First-Quarter-2026-Earnings-Release.pdf)
->> /Border [ 0 0 0 ] /Rect [ 365.3935 584.2898 475.6855 596.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 378.844 637.0898 489.136 649.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf)
->> /Border [ 0 0 0 ] /Rect [ 481.5235 584.2898 538.7065 596.8898 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 52 622.4898 186.211 635.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf)
->> /Border [ 0 0 0 ] /Rect [ 52 569.6898 126.109 582.2898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/one_factor_sensitivity.csv)
+>> /Border [ 0 0 0 ] /Rect [ 305.2915 540.4898 386.3935 553.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/one_factor_sensitivity.csv)
->> /Border [ 0 0 0 ] /Rect [ 393.985 487.6898 475.087 500.2898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/sources/market/price_evidence.csv)
+>> /Border [ 0 0 0 ] /Rect [ 356.038 359.0898 430.126 371.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/sources/market/price_evidence.csv)
->> /Border [ 0 0 0 ] /Rect [ 139.549 277.0898 213.637 289.6898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q1/q1-2026-earnings-complete.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 435.964 359.0898 508.9285 371.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q1/q1-2026-earnings-complete.pdf)
->> /Border [ 0 0 0 ] /Rect [ 219.475 277.0898 292.4395 289.6898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 184.468 277.0898 295.348 289.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf)
->> /Border [ 0 0 0 ] /Rect [ 349.0555 195.0898 459.9355 207.6898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/data/valuation_inputs.json)
+>> /Border [ 0 0 0 ] /Rect [ 301.186 277.0898 405.0625 289.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 16 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/data/valuation_inputs.json)
->> /Border [ 0 0 0 ] /Rect [ 465.7735 195.0898 507.7945 207.6898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/valuation_scenarios.csv)
+>> /Border [ 0 0 0 ] /Rect [ 91.102 127.9898 164.6335 140.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 17 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/data/valuation_inputs.json)
->> /Border [ 0 0 0 ] /Rect [ 52 180.4898 110.9365 193.0898 ] /Subtype /Link /Type /Annot
->>
-endobj
-18 0 obj
-<<
-/Annots [ 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R ] /Contents 32 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 30 0 R /Resources <<
+/Annots [ 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R ] /Contents 27 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
 
 >> /Type /Page
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/investment_view.json)
+>> /Border [ 0 0 0 ] /Rect [ 211.9045 654.4898 416.14 667.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 19 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/valuation_scenarios.csv)
->> /Border [ 0 0 0 ] /Rect [ 91.102 654.7898 164.6335 667.3898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/Vertiv_Investment_Model_2026-06-10_v3.xlsx)
+>> /Border [ 0 0 0 ] /Rect [ 306.457 335.4898 363.64 348.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/investment_view.json)
->> /Border [ 0 0 0 ] /Rect [ 473.3755 490.7898 504.886 503.3898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/METHOD.md)
+>> /Border [ 0 0 0 ] /Rect [ 386.992 335.4898 444.1855 348.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 21 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/investment_view.json)
->> /Border [ 0 0 0 ] /Rect [ 52 476.1898 221.806 488.7898 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/SOURCES.md)
+>> /Border [ 0 0 0 ] /Rect [ 136.0315 320.8898 190.8835 333.4898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/outputs/Vertiv_Investment_Model_2026-06-10_v3.xlsx)
->> /Border [ 0 0 0 ] /Rect [ 73.0105 142.5898 117.94 155.1898 ] /Subtype /Link /Type /Annot
->>
-endobj
-23 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/src/quarterly_model.py)
->> /Border [ 0 0 0 ] /Rect [ 141.292 142.5898 205.489 155.1898 ] /Subtype /Link /Type /Annot
->>
-endobj
-24 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/SOURCES.md)
->> /Border [ 0 0 0 ] /Rect [ 175.1545 98.78976 244.591 111.3898 ] /Subtype /Link /Type /Annot
->>
-endobj
-25 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/archive/2026-06-10/README.md)
->> /Border [ 0 0 0 ] /Rect [ 490.2595 98.78976 524.101 111.3898 ] /Subtype /Link /Type /Annot
->>
-endobj
-26 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/main/archive/2026-06-10/README.md)
->> /Border [ 0 0 0 ] /Rect [ 52 84.18976 85.8415 96.78976 ] /Subtype /Link /Type /Annot
->>
-endobj
-27 0 obj
-<<
-/Annots [ 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R ] /Contents 33 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 30 0 R /Resources <<
+/Annots [ 18 0 R 19 0 R 20 0 R 21 0 R ] /Contents 28 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 25 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -192,89 +157,84 @@ endobj
 >> /Type /Page
 >>
 endobj
-28 0 obj
+23 0 obj
 <<
-/PageMode /UseNone /Pages 30 0 R /Type /Catalog
+/PageMode /UseNone /Pages 25 0 R /Type /Catalog
 >>
 endobj
-29 0 obj
+24 0 obj
 <<
-/Author (Yuyang Jiao) /CreationDate (D:20261127223730+08'00') /Creator (Research report) /Keywords () /ModDate (D:20261127223730+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Yuyang Jiao) /CreationDate (D:20261127225544+08'00') /Creator (Research report) /Keywords () /ModDate (D:20261127225544+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Vertiv: strong growth, a demanding valuation) /Trapped /False
 >>
 endobj
-30 0 obj
+25 0 obj
 <<
-/Count 3 /Kids [ 7 0 R 18 0 R 27 0 R ] /Type /Pages
+/Count 3 /Kids [ 8 0 R 17 0 R 22 0 R ] /Type /Pages
 >>
 endobj
-31 0 obj
+26 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2925
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2775
 >>
 stream
-Gatm=acbC<'"umujM?kUkto3$7ET]8n4^I*m?j_e=&24++VH9P-4-(_,qEFgIU7VqW_/0cL)3E,JD=JF";3=IpuC*.PCi#eGP'nG-.ep('tJl$kjG)8qX3Y?Q&&#M60*\,Hq$EcdedCT8da\ppf(',/;+gnp/b!2Y.B<r?=tGDh(lkA0T\]\L@]YM:V0GGcbnR6's-UNkcUTE2s!Y5Krd(9;UX'@[<bEI6Z8HW4NEr?s6./MAk&UMac#B?H>=W&Q0piah+oTi@+?q:7-m@[g?ue]G;*qPk>C<\,*!Ho*5Zm260R6^n6@o@L\P+6mUH/dBnq)&f6qZ)Ols'ucj2O:s&W3C[XC`EY&nqbpQaUclPW8d<?]OB/+7gRY.$0)XK`:8H`W_>5C^"[J`sI.BH7\._6m.Nrj19NB_F?J)BO>*\]O,"<QZ^m-0oWPbi;OD#??f+lX_'Y4g":mJBP(=Ek0C//b`f+@,L[Y>dl[hA&Jmh>`0X@7qT2+;8lF5Ve2R-3fFll3GrsRI@o2rC9#mCHBXLs)rQ<+<L,&]X!9Mbo3t3@ihrg&kRHp$PGe%EW=?9!,BbI%A=]gnbg_7D,tiNe$<>Z#L$QL\*sQ/?X&W18.NM?bRl]0t':EI=d8b&QASGm^esX_g(b)/Y)0&rZes9kL'9k5YQ3IjkgW<13fW$g.0,ktCbN]+:2i_jI0Es&_mH?Tr[Cf)(@&58%=-Z2Q1eHNUT3GlA<aO,n7&:c#:7<.QB>t:^'F#U&BN=9uDe+haPjh64>^0^R95.A/KO]]`GX@6>Q>?UVnf/F0%F!AQ]e$Jm!k,+F<+g?cr9^*V;olt(Npg*!i,imtam$jceA.g8W(PWr.::0]4tEbe,l,_%3$t]jpD:":]r@^#:7DA949`N*"@95W`H_h,\_0q3a[R%k"HK>$or\DOF':M&$LbVFe7i;L%$8JJk]ka2Zd0tPk8mI9=0kdM(+3h\Nl..G1<BPC!#UXtnDR$Re+C2e00D+DDR7L81Kq]!U.Nr*TL,d=)&_HPFB64@YUWXu[RJKJ=ZpXEU\nd$THH$R=:b4/YI,82+LHD(:BDY(M)5LE6$Y4CITNmk/?.BcmWA,Y^F+&ceM85"-#4'pqO(ZTAu@+"!M'QIj<rK(IAd;@Yt=E;qc%5o+7WJkq+CcY$l"@El\nhkJubsQG.'<HTpt-G`aH7/dmib.U0Z(pBpV@H"756QXP5`eLZD'FQ.<sW,m(l-$Wj-:Yn4kDpL'\uSo.qE&9f6Vn9`JLWS4:+2(bkOFk,-KJSju.=l#V3<6:SU%)?d/muCj-`<6FA]lOF)!-FfXZT31u@F=64'.2WW?Qkq%1^q4bKclV4$mBR+i9>ZVJ\!o'8Jh7NYN*b'%)D,lr.)Re6CNs?eRYX1gOf"?ogO*-9:]WS)mt"jqZm"A/pugd%-+S?&#o*m+1J@T_S,Jm^FVZMA8,PEN=h=*N(5Cd@g0JVbg*q#E&g4Mp9f_(gDeP;!$aKs!EM,(kgD6_aQ&64)5B/m*VgL,A&*U?0Lf(<^8HMtg71/?YH!0HY<-L7^s&J"_>Btg>ZCP[G.#u$[dak1#(V]FNO(q(Bh@A*7/h@LZ,8iE?u3R"H6i$%CS+<im'`gHq]Buso$/3Ee-?U$#g2UuY)bIU^NfneMsLgMnRaAtj(K<u.l4LB$]T[5W>(M#p@^Z)_hGttN`B-F.OtGsjrN1m6M#*9?pM^h?:6`N@F=[i:B?d+DqL9qdK<H`#0r+JZN=f>a$PKCC]pW_!VLISCj"SK(^=NU`Kb?/f.HD\`Y.p4&T3eRf_f*GFgc"`5Pm4r)BojO4X#/Kn`>j">klukW.Tk0>JLos[F3VT,S>'iV0fk[Rik`RKo:/GEg.qEc,Oa<eZJ[=oT!84_oc,`\_%_1,OGRtNfTBqkD.n<+<:;ujBF>*QTW0D&<Y?0gG@k!iYfT7>5`Oh(2[62`S?=0J3Q&2L7+'GHlf"UDEfV>J*6A^NF#rI5!M*PZ2SEP>73Ptbe2mKh)d1)X$u?S@He$ml/B;2<Q&!-Fqp?0N2$*fLL7!IJP$T`WL:+hL;igJ&VY]'"2[<E')V*:p[V;)+r4Jrr.me3Paq=mAU'=j,(K%[L^a<8%%fTu?M$V1$80C*]Kel&r$/pjbPFd:&]L^9hmW7tUq'9s]l/c)1;YB'g23926Z,f$rliCmbde/!M5<[*?=/HKUf)i5j$k6(%+IkF\hNiZM^&SDn_A(Qg8e/amE917:^an9^Pq4[-$"q51dMNuSl"DJ=?<"T"+hnbkft0dl84S,r(\ZhT6\_-nG;!pan"`T=EYRePDXO;H^YiWaA+9Ap^6/S=CcM70aH'#.M@jA$Hu6p&r6;3W>X[@<.]!<eb-g\\_^U]lu\ERiOK"Ni,q)35$,_HBUqn+#_??6eHoOHc\6]`WRD1GAmPbA*YJ2`s#saTSf`5[3oY4W7j<Zf-g"&mXK]%o15G<AqdZ%(Y9DdD3N2L+9m9E^r/*Saa870c<VY>G,p.5--0f'r(@54X?/K>ZS6Y=hNK(%0FE+`:7'G>A$?#&b7[a8T@VDUl`imPQfCcsS:R^ASX4R&kcQ;fC+o;T2:"NLYdo7jHhLpme\?U$tfG[rX4QlDs5C)CG9>4b2[Ypr^<)o1H2*=T&D'V#g$BDGo1q(.RR+ktFE<fD\dhJhLNqAO)c,MYdip\sP64Wk'D;6g%Eh7@HW)FM89,lX2DpN*L#J#h20F^W%?/p\$D<q^dID"StjPFj6VU4)&;q-YoomL9bc&KTGf%"*RIr*0&[q':qe\'H_qkA=Wf5<'4<bL0ghTs:,dDbKaKX%=I.@csY3B&0urLe^VeI_?\X2u^ZXdC/Um5GMA)['S_S&?XVX0ftl]^o\^N4fO?PYBY<&#p9E&a`k*#Ls&Rl/gdYD!<TUd>%86N@;M'D>4R"lOLjToma[F@b(~>endstream
+Gatm=gN)%.&q0LUoKuOBSWXQt]INN;SZt+Fm7nt4B<()++s@7!8LO]j>?1RjgC95YmH>01/=1K(d&/Op)aM:G&-%%SR[!mQ\q='C556,cQJdNLKY.9"p"dU=$^Lie_o.Jqpn!/$&"iiL;*c$d(dJC)3+k@1m'd%6002BJadKKF'>jm3"+c/T'W3\">=%q>LARMk.$;j7Y(XuBePb"qBU#YBCE'rl^'<JIpMC)hj"^HB509o^14K`qJNreXrqoR%q[@\`&DTfk'S\1#aWT=[%JttD%HBDn6-@VtSt\TnDEj(Br5,u4-ZOh.F3gK!:R(Pqn4E&K)\+tQUJW8Cq=61A2er4.9N17l"fkha2sV=eaCQg#>ZIh2OisjT>&3ILeXe8RTq@sZ>f\tn0XMmZ]&;;@>lNRI"D[X:$&p">rn=Aa#IQBdeCj\_.WHB3GYmK5?B6h\4g+A9J;^O+Kif$%(-Aa8ODfIpQ];;k+7V)*-0pt=@&B]V//PTU2Z'<#??"-RR$3'`S,K48AhB]8.4_bk?GNF=R0:2c@)EADH>K1%X837]_7a`E*54tS!QRAHGJ_%,Z?;j7_r/;(&h@,-Wj*0hs5DfCL0Z?sW\.jHYYqr)U%K3Um:N-Z`q2qoH;pi>)(<1^c4&/-"N:rTT:q?U/'XIRLt&g)_">fR,4B9I&urEnKeV]rqkD8fWc0lj?@o,U<YV4mQ)IZ:6FO17AZ#S\CL+g%h\aiK)N>C3&+1/r&-EE';+U\s2%=RnDe(H$WhlXq$Ct/XW+=gLJ:(0&I!BeYi#3c/P\)M9d2`'lfihs-"upp-lb(K<l*295/7r>CX)E:JJh&aK>%VNAohU1MOG1F;aRKnoD4P0#Znrl4D:XT=dH8')KT1TY7k.!Fk!r(an$5bo=d'Xm[t+lL=1W'C`(dj/6<&r]YSikn._f/F@bH*5Q0>Yn(\cg?=_#)p'Q$<Nn59ri,BYoMapm"2^biX@oG.1fgi$j=`h^!LBiqe\7oG:j6,2YFa3b8oNPV/l8UORbBS;KMLm'Km9VK*sI$%IH=,IgF6d.mm+E7u;3ht,j$"t$(dAVW\Y@4P6-le0oaS\A75.c1f4&s#8;\_'7;of1A7h<rVa"S.)cj-EkYIGjn5W_c825c(de`d<jh(N&_B]GW:-su^WFfo^aUs"3'8t]"P;CCOQUs:7)Z7BXsU_mJ`I.W1LJ3eLtB//gBU=//o\!`7O>[k"ecmZaL=u*naX0Ac&F0(;3cLnd:c+<J5kMn`0G=;2H'![oL48SM..[[C.`;?"QWgq.EU&9F0=(nSBW+LCYY!:^qV_JRl/$':'.Ga$1(@UCp)eTrXY;cn*'uL)+EkQ0lqY(jTN9/=@:+DpC^1\`,/u$oqVCg.qi=]ZD,@r=dm+<N*B*KI/_Xr,6oi\69<GuNG=mLD:p]>#rXiK*gPc^b*&\?Be9[;2rVkUqo>Lf+-`jfm(SY-@8'N2kdT_I`_OXE-YlWIZVa<CjCnZ-8/F\g+CR;P;)NjafM$g;[-rMOf48%p?I(G&`F;#),4gF'&q>Mdo";E`[<#,TUV0eU?K[QtMspn>ZG#Zb<,.g.i=3)TVe2,:Q[j&ff%/GE7e`I4&bAFS1#`2tZGP-dVBd^#1KIcC&rNp'n_<lu"t+e(sP?-8%YU.WYfG-*Zg@Fj.+Cd^`-)G;lhXPMa<EXStDC4SSnkHJ!"g(='qq2"tGU_sO0^t_,+>\WUg;N#R:OquhK=g5*H(ht_>;\'B_4q@Z)6$W<q;\cHK##EUB[W'^kkm@M+U"6IGjat_tK@rB\Ou/tY@e_Y+j+lf+R)&/\-1MM'a-52%l1Xk(_`[5q\(!D"fX6DD-d(:S#sOe><t1lGV%UhTB=C.&/?r*#@NhmOJ):/7jUBc'9O^T3JpK7)4t]8q'SJ[OL)!9j%IOL^K?R96_sh:i_E>-WHPD)[!DA$sru$dR$q<L[H(OquZbeL8+V.`8Va'2l\)\T!80GlopN]u:!R:WKm?:cHc8097e8@WpSoU$h#.";R8)AM(:5kVEq"Qs'-UeJWStE7J4AdIpp!MEU/l!O8ju32Ag7)S6iU^lW:^anq50r9r&ZK&Z]KclVSe,n%>WSIY"+qshoOf5bl8Xn1r_A7ebd_kc]E+WY=l,*t9]m9T.C@G!j/$1Wm)5"EG?!FU+d:rC3KSD^8>PTrE->,M4D5g4bln'D!kPA-D-sGS=m5bSN1CG=N_V1!"(.r.$trX'cdq=\,6[oSY"n3/+D1UuVG7B;B08M\*e8X!s.:qU01\'[:?Ys)JY`Y1V0!l9'(5.tbbI81r`J=9/%L]G%]Wht*)rOmnrnb&LKb_3<VZBlNEb5iR=+B?;-dPo8Or&^,NihmE*ci:7]20.m2L<1mL6&Ief&:X\F2f6RZR!7>-4:AX[fOOQII^+JJt+Bm*?pI'<3usO0e/Un"<_D$['liJMpF7>n4=U!X_f.jJ1T*]<:ZkNdTeUMi+rie\2-Wkr&,hN8+]o"Nk14)g+/<N?FhIY+m\J/SUYgC]gK+Sp20eUrL]Yhs+Yt)G%N-Uh/uD7^qK]]c;"S1Bqc?@5!$cFa[ZF)S495/kTBHF/^3k4sLqS7q:ep#N8@bQ?c]-bYIsDKJZRA7PVe!X)!R2[XjGYW1^h\ksI$4llIbq4+$k!+&lr[ETi\t59/m7=hCXfHgkM87>OU&?QQeB][`hulX+CAKiX2Q:m0P'qW:lOW]"s_VMa@19G_\jP@>Ph5,UU&'t*./=4UX_%<N-b2<)n?=U1fA=W,bgX_N%*DMc6LrrGTs''f~>endstream
 endobj
-32 0 obj
+27 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2666
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2897
 >>
 stream
-Gatm<gN)%<&q/A5oRg/E9p%+0!?ddm3F44UC+lj:g8]Q@&OUST!!COU89$.%^Sb^`Te+mNfIgC*KhG3Kc8j_*KOXjNr4e_ikiXfd^I]hFBt^>gM_\K9SR/EO5$gWMMO)p>c<'dGA9gL[J%95@.k&$,Rdt80V2O./<meO;hU%GQXJ2FJ'4%M\OJ4;JMe.H8Doh;?nYC@4(=O##CV"iJCpg6r;nAYskO`rp,:,)Cehr]3BgI6q>Bs%GQ9S9YTRZ6Z^\h/:^Sg`8I,(.?4NjI1\eo:^B90_lGiNio/W/km=K[r\#]?0c^s=c>nE\/S&'<uaNcL.89!US!>>^h7M^$4).Sa"JU8'6dP]ZNfL2KfJc[C8+Npg7:bHB;BWV[Wu_5iCKkuuM4Rh&KaK=%EmVl:;()Z&(mK2;AC\8Rq<.ajlo%Yq#q8&EYF$8\#.gW3QsL>O)i^2eQlg6Ag`.k8q_A/&:,iam[-U,F0`4QCC.'Ru=33_4<9.iYOZ3[f1ZmsH;Nk['uJ8Th9fU3'*%kKVec6FM\t&^QXu<+I%?EP,E8\9OgM21fY(fJp8N'iHB\#EuH8ge21ncpkBOK/eZ[[-=YZ`XUePn)_PlZ<c4"j+t$QjMt"5=d%UA[[)mt]@kB5X5k+-lq`$q4/9so7Q1d8n:@F;`//7,M!Yu089i=C_HEg9WGpC4Mb`V8k>J`D<"Uboa3@.k2R7I1/9Z4gALgO4*PeAW&Ztf]8ubmFBQXDmNJ,a\cE/?s'"=.3n/K,o?BR3ndHpY,&E?&7SKtqU&_=3EA4tVG0Mtu4m%*>tJCddIOP)%[IEouq6UN&%+Ne]R!A@hp.D=>uDKZf1pquf'Pa,tf*4D;%V40+_#3>[h`!!T#FI<BWP+cphE[\CF&"HUW$@P0+K\[<!#M1OD&%.S&0OPp7n&cZKqF_ml`Stt0YujE9f>tu_'SY%[8>q-<SE3qA*OE>C1*@9QDbs$ko0;OC&IkaC<VhM:-D7c`m3?q@GZd(bWP6]94H5["$oJ6@]NM[!hm*EYa%;=L^k8[g_WW5%<oci:erUjNf%0%'^>ia9:Cj_NjDHBe"Lb!X_K]-UJ?2$"!4r<1XmQUJV73i!4C]T3LM/psn"g7>A'_,+B+62&'$(TjPM]5T$J\-s<d*f=jLZ((5Uo,+;1TR8R?i+Y84`1p+G3a8Z;3KjAe>JOQZM4`Skd^V/"4p`:4Er'=M7QkYp@ng+>@&3#>?n.O+AYOBq7^n+">m,9)[5&L)#l($CQ/g:A=;`?s/:5kO%"B6FP*&8"Lo9SG[[']S8%Bjp)9rY9'M'`3%Z_f6P6[RrnWVHN6pG)p#d,n,Y(ga0!_g7)`Q^N$#Y,&#PA7#g2l`7$.4>!2C9F<>#20X)\bS*FNAo=19`*QF?'RQ8;&\+Q43K'iefIE?:fT3_T&g\us_?B?@6rOgIX@#;cjB_P00BASb3L8$l+Z42jmn*Z[n23.VK'g!_,p/g'->X5DfS0C9\86Y%'C+CiLiPU7%egtq74\&WUMiua`5#U(EH`E=9B,.d4[JmINcc+7g^8+%E>F,&"o1?aa$!kVL_B,YHZm4-0UST>=C7LNZj(b%"<N!"EP][oV9oc>m#6>N\u:K-a/4#i3kd%519`V"8*e%TTriRt/q>WHA2P'>4;)UblV3l9YbZG<Q^gh@>n^X0&N=o(#cnO4=l3aeV2/rETC)L'R0`adRc2GC[/U.4t6hW*`,1bWN=6rm&RY_</<aD-r1:Ge_RWuULf<Vi_K#/sCu;q=g[NtT%WfE$>0;.?-k`o%]erO$&D(gG&jmP1Gfi-A;[*''eGj&'7[3V&[rN]19Sp1hY?*i?Bm].gek&/EMs#cfaFCBM@!a<:U-'L%gq-^bM7C5u.k3Fn]$3BuZJOD4aQeR-1KV+D\p:H\/&PK7bO)mI3b`Xg%.4XIF8AZN(BbbghO]k@U.qAC12)q4.aWD_#]!4PX:2@[5Hbd4rQHkFG=/cJN:)eT0<brF:D)Iuo$>cOUX<=-PQQC]cu#GE4Dpnn<U;#56<)gY?51):uo`:PR9L\Y2aO;./o0=r#WANs;N_u5$f7uNK($R+6oqA.Se22[_X%R)G]4LOXh$EG44m?_CMWV_9cA;^e?4?f!Um)Eag(OuPIj9$Le,<V?u"%42RJfpA?(f$iNF\*r,5o'0;$P(E/bVI<FQ2%_m#fkY87*29IPV+]`hg(mZA+L8?Cjg+#-1Du'c^i&EAKaS/DMF-E+/(g[CD1cpCO?GC\X:pJ@]Tgqq_Xrq)T/q\gtiDFDIV/a_KZo02llrD-NsE5O,;gG$REAc>s4bASD]*`Mu.E!e/k4L,JP_"\,>sbli(uFH$Y>U\K+TCD1*j9/>MS/p8)JNs$YLaGEc^b>"SRVpN(K@=+`?$Vs,KAI0YVbN:YfI(VdU')aG<Ka!`2+\ahn`G:'O-'uNM[V+_\A%K^G,bendmc]^?&oV+CS)/L6>&*n[<B*<mb_I'nX8;ua()!pE$:RST"ljmZ\iD'$_o!^f+YDqQsn/hCP#=X%[<b6++S`PRh3kdrl#<%']rbD:i7u,dlkkc"T.W1&WgWPCCVf*^Za^Ii9gQ=DrW[VdLGE)I!=BgPLGQqgLIAPFdXm]-)G7Jhk%VsG2B\9_UVl;/U44<6jfPAbJ];beeJInRe'31s`r(lp:0)c+/.ok=~>endstream
+Gatm=fl#P:&q0LUe3f2b>Z_Ef>a7E_*'83pAr.12J9bsn/ZF0/-u@<>0HWNWR[Y9i<Y>dk,"V.)WieDG<&Nd"Mgq>s5:q]jG!g2O4RrX2/BJ9iJ8Y?PQT$;L:7R!-,`(8qNqYL=4o4a6Unf--^o)e$@.&h1[%DC8HI<a)fZr9/H8CR7Y`PBj$_nua]/<QkGe)F]!fLM_2[,cN?7r:iOH$D89&$4H0&MfSdN<<t_A*[]O1qPSD,g4h6qmW\md/PTV41]#q2O3I=Ug#!8OP\p(0etbEP-:^T\.;qPBhb5i"'$M>RFr\DF\=*O_h1*-fe2e?4a^#jTs1jUCcm8f:,8i*M$KCVPso&e#'9c<SC9OA>W"2%*:9"s/<NVG;c2%^N=CKWdC7>DIfc:7p8m:RZNC22O]Ml[;<p[CR)<<Ep-H(ZWUIs,toOd_pQabQ-2Z".j`=!P5UiWh@uu+bW3d%<LZIDWM0`Na[c?%?oQP:>P!VEV6Q7A[M-kD[7hNp0(3nZm'\2A;5:U(jm#TM>G6+lo9P:%X#A9P;[C"^r->En2197ONGnAXUu>(6XUQD<Akg^@[b05aS$h(AY%>.Amh%f;ldb'4N<JB[EZrmro4g]LB89Wd%$ag[#XC"_%@[V8&`id`eW85D6Lc.^o;)BC,J`u\&?rpRhgpEBnb,QT*L8hp,@i:;bjIID#%d^2FiQpG&XD>88ht-+CY:,ID6ju/ihZo*iU4Ts,T)TG^uuW6/\,2pNQT<H@h71\3dVNoSg+S3JN\rEQ[*`"@(H"-eW]#Li%6T3dkHU,[4YOh/j0i]6U!%/-Rm&=?X6nsoM8W4Q*M6<pbdAs&L*/N2+9&*J6Y#QPAZ>=CUTL=dr9n?Nt,IRBH"t8B\A\ZibFB-)c^LC?V.**#;S)O[O`FI_I,9PmNu!]!6/[)%R>GX4-#F]"7T95c=QI*4o/@'h"#BWRX:l'Ye8sQS\(#aPU`P:h@[MX:=V6_<]aSq*&i_I^(Aes]OAVK[:R&F\hr(!J/!t]Z1S_Jh@Dod?s4e[^e?o7jC9!+VG5b_1MG-.%ULDgkU4E*pD;AeFibB.(:3<,Q%@#M0V\iGF<KOGelLEMNA<8%TN)b)=8t^I#mpL&FXkGoXL4S$;!Di4d^$$5?*"Y$,)dMV@#Js9o-b$<W-HT(LMg5S!?o!>ds06tNC#J6Gj'Im3D6<,SEP&2p$O]Ka5uKf(0:nfFH`;=*,`/]i.]/?W5")@ZI@Zh\VEA!Qd$T@;utDi,>?Wf]7Nj<ege8=!XoW_Bc?1keIp[U8\;JNIGr[O%toT]@I/5m6_Bt^N+;7#[I"Q:@R$Y02S$2cag;H6)LM`XC6!O"fQ&61$>G,e`7q3*a9"i,KnL=25Kp#52J?'(1g2eDb.J5L!RU?-]k1ZgG+f.1SGg'18^'$CO`R6pV=1qY&JOgDA@XV*5SX@XM$j\*Y,8<`<u[euq3A8L(pZ$]GLc!&eu.j*:g*to6O?Uke<oD%b&sBs9/?cRD3o%fV98CI=tsP19j#5!^sI_J=64d_VHGYi5NEgDC5p5Oe8.1!@="4Fd8lTJk.1_U&JdF6dgYR3"D47#7NYioU1P"@OebR%!SiCgTrBM"ZIF[HC!1H<cKg#0$+[Kgnendu$rtR;5/U3p)q:]`.Pi_f6hj0@6U'&N4]Gf<D4@9-7LJTphKIrP\ui;D]bHA8P.J])MKb)oa?#3GY0g3&$Z0X<[%c1Cf3F'nqM2mnKF_A=+fli0'mcC0[:eS?lMk*14/!OPrku0_h"`B^C'AQ$8P]r-9=$8t`a2!<c8`oTM8U"JKC'X@c9FZ@>91\=%m7_flsi86F1EE7Mq3"EKgJ"oe#FpqN?!aj9?U*m=>js_)&@_eTkT'6Ru^aBWdMSYVI:k<W?!,5Kl.8,$TcT?.bi:$#'B:kI]n8C)nZ2[_'Q<O4Xf+5J>L-rqKL1_K2*#JXm][%I=KUUQh_f@YENM,fE_(VSNaKZf7pU@5R;Q\`$nZ("Z]/p1$%?3V_:DI`>[XQjGY^Xh'1<!P%1[J?jFJ4O5&*e>]KcYn`dRfa#ol;Y'XmeEfr@0qP+3M[AKFeM&!NI%)2\:DEsTVV]F&:?C[%)3p/WT@jacV+PV9VX.(EL,Irt""B\TNTX%\`%Nce6G96f%h9b>oQeg$9a3eC8nl%:*RVoG!A&@0N64P"3*I;LLJ8(43%G)s]UTQj!&^Gdf_ZKcWa6b'co1!XF]fY7WUrN=_^=?MR]4bq@1EHbm<ctGHhsW;k*s:$ATsb03f4!FOeLI(m$>d6O*8CEgbQDm5iJ#[L>>!"!4<Mo[?,(`n1\5+PKU0BD3:eanB-+U''(@t)@b;Je:UZ)k+1mM?$[KXqd+c7tJ9AJEk=4'pZg3Ae1Mm4.j$Tmk&M][#ARGr1$-dJg*1CR#`7Bab,Y&qf9(Grl^KGkL3-"-e^[@lceLUn$^!+l.K&@@kq2jDn4ZW7_&M`E75Os9Zb@OK@]e4\]E[]pKUrse^9n':(5QjjK,r$^)k80XRf)<9gb-E$Kf%)W1<f"GL@g[^+GT2_.4U^1@58dVg5)d3#H5>r5@2p?;?aS_JLr^h;6T[=;cQi:5isD[_@CRB+,qbV%rhRQpMh)a9E;"9rghLaop;5UXA"1B/4_bg?p]I``W^l%J!-""b1&M(9*nB;?`0n5mZ$THBZbW!T?\33D1fm`qTJ6dLe+-qo*mZi!"G[S97!H``_"Ds?r#`c?n_CfD2\2\$83NP7N6Cg`Re$bj[jQ.X`r_Q:*kDM8$1,81s,[QipNF&hq7"j^[WUt5WRj5/pqRoJq!\69B`-\Q=3nn`o9\(4<ElBdh+q9WVT7XK?<!kM-uZ&%bO0q,p[bQQIc"ulniciJ;H5858NV3=7o9e2hI_Xeag\_CZC#A'bN/8MC39#rl<aj=~>endstream
 endobj
-33 0 obj
+28 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2975
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1957
 >>
 stream
-Gau0DgN)%<&q/A5oRgDl9h@%A"COH.'AH):g%%R3>PgA]L?)IH"TsQ[eUIFfScM+)&kU($Q:n)C%]40B:S4LS0)g.Ys/[LBa"=uRmuce^m=N!t$0h.BH?X`+a+]_=PD$1[V0J!;aJ7''/h.4k'F%N7'W-m48*7",^0D'_-%&MRb_Ku(^rJ`]68+cTF1ds"g*Ij8#$5c=T@.RJZX9_$h3Od6F[]HjeVhBcnm)%!YK1qd3W5:.b6OkTreC?<r`)1M\,T44?g77h2RdaC'S]BBa4&k\cEU.ND`[(14AMFi8J<A&j*&ni%H+Q77"-$e6@eYV4'h@i?Jn3c\Ufb>3f'c#[.rUs8OLgV4XZf4E>%hX15D@:F7FYH0gEOIp-E5]]^ZiEoB`.a\!rT-53SFpD8o;H>uPHeWq2U6R*s&f?ufp.SM1(0+H`kbqij(F\\s+8>Vl!-!,*!KmcA[PbF\/aE>4)`DrX2hYIbPJGk9nc@4Q'OpgNq6,.Yh13`Lu[WN(SOr&AZT@.&HXQ$41tdDsl-%[m[5\bu4UUrro3mc0Xd-:0q=@P<Qe@6>Vd!`B:6>,eN.'\'K>Rqb0'A_4DHdhbq>G+'4:BJsrN6T`/#l?_^mE1#Jq#<kd47@UFCmR?>$ULi>2FW-%uZo:3cDaNM&m02q?1d')tn'^fu0KKZp1Ragq@<ac20a7R/).tYsP:Y49C`c5J3HO;>FOs-e:P8ABDKsP:@!bq4IddEsT%@HD!pH6+iaq,FmV2$Ze`M#<V!0W/`b.+#?Kb.mPgpK[XJ*p7KD']4IK'J,4eoRK"`QVs\_nc94eK8X9_2qH)QDo+#e?Hhb;m>skN`;q"gO,X@i!la<XmjQ-G4-PK!c3"0!?4h[WTj'n`_"5=iJ_I8]?2V;33co,k1QYNUaJgQ"+tQ/!8NZ"W`VpAmai;c/]g!JN5>uE?#h@7ol\^\Hc"(G+gAN>Sd&.OaA+M3%U[Y[Ffd@D-[VjOL-N7=&\&):GS-q*Epl>Dk8@tP8/Ku8QFtR<DI!S<t?dI<N_mF77Vs(fL5hh5<2obfLa,hO#\0N34iHf,K_FDK27]%n5M&3jBm6f9$RJQ*h+R\82O%FD\Vn0=ZfTkL8LaV\%Ma%M1"!W>Z>sO<-_Ce:5<_a0VMOGm#+UrKqtU7[!<:(S!-mGP3D*b5RW@]6XQ9_MO\F+Ar`T;U*R=!KUS]:?0&"h;M.Zoq%Z(0h.-gUk'\SY!M^d!s/cVTX+"KM^XJaP3e^@KBnZpP/aX1G1l6hO5N;G[]kWZ:'Gg.&a`]22GI4_H<*-G5.=>)cnGpad.MZU"XapsubTpjR`B>EEiA/aahs8#"l4S>DfM(eS0dT@)\d"Xj%1<_m*#dJ^&+r[;45T`(c9J.AfZ.l_aHW<Ng*!O2Z.Stl]-ipSW[YLXNG(D=on@&[P70HcJV4M)^tcDM@^We9;RfdK`gFu7]b=s2Vg,NcrLWhXR9.;\gMgbC)*K,./&M825)<Q.pR*BLqH_6]N#+ute[KfIa3m1r<tIF7I.R!5/)k;>j*)iN%Z8\hL;%t[dA7q2:(f\&Bb)&_/;4/eE/<odfdoB4'pA3>::u0TjbtDaDBM/`*Ro56J7HF9a"(s[gU-ElZQD0ukS6iUaJtS=Ms&hkZh^Y1hmTfK7R1R5O3_4])Z%IIgJtpmo4D46&(XD76SfHLDC@o>eLc/`lH8b*_4&`^0,q(/VRo>p7,9LtgjSZ+;*--CrU\ll44CL`$CSaA9$(&V6+4"^M1ST>9V(>E@m,Xa\C6'`V<9k>c"$Aso$L>4VcWOpKDO.GENR[`)BVq77e*s.)0[MXW5b`+d[-\7K5Us3+!Vk0aB!)3_jE-%\>eBhM5<&9`cOWB[Y^WDRd(q]b<g;]#IrE0$W.TJrIR(?Po38$dE[n0)kd@h-:ZXiqS;#C>KN]Bq/Zt)fQ74aA^q0lHQ_UVf;dP-fk,9RLl1jZ,?*$"ONF$<WO_JZ0jaP<C5L96=P,^O'1OK7KFtVg3\XO4q@Z*B]'bK(10633V4$M:ccT;L:80k6Q@L)uMcc=5,OEHSWo^6B%]h)W%Ub"Nf0N_V0U3JCr>S\`3_\4!+Bh]+Kp=rJgmI`Ac^4RQ0o,Zdq0sO#P+.JX/Jii?9d!R9P7MoZX>bD@9.%L#\:"[k)-oTZ7!I2"=p@h89%Uf?`36oNRW(1M'8NGbT1KYdAGncq8Vt]Qm[FDW[M78EU8lKg%q_cL4!h<TXW\tjVk)=s(iMjrN-BHTAr5O_,Bbf]=OGIoKHr;p$_I/4]dL@WJb+SK$i0H4Ald[[gmOf`BjDE.ZOJ/[\,0Tg2Zd%(0[M?#(]nmE@p:Th=tiDTrqBf=^AP57n>']p-<#V4PA@tCh!8)lZsok4,8h=gW]CK&@-$)k]!9d@6JTr+eWa%hWM1Lejo)X6`sT.6gZ(!cD$Xk1mZR^j1tk[C5XSR'?mZC0\NBAaI0CXHP$'VYB+F%52=$,iYk:CK46/+A;Wckeaqe\fWnEsI`CXaf^`3GskXYNPJ5HYc!)uE;j:=_]56V^e=MkTp+3'(\7-$T0]1="*`BK.gN8VYV53,MR8mBH\$l@+*B^?`G4fD&e3>Q*V\nkAsG?NVgrHs[*d[6W2[%IgXbTE']h05A`]m4QT2Z92U7H9anS*&\u$"5eJnc8OIWC@sqrF[uKZfW\_['&0\]=P^@.;hg!Vf)D,fWAJm-C`/BU&qWtOYZg'I=Z,ERfOIfge^pW]URSVnRh"3Da9tlQk@<LWg2*aQ9)_^V>kLUo8tCUs(UGI75[TAMX6q$D6UU_@guA2h3GF>B8/LSf;'s<<S/Gs8e8Ab\R#Tn#d=uR+]!LBhD$\N%D,[CWK4DOB>4Tg)^&UD;5)rA#52F*=q?TCZE,^I!p%]IYcq-OLn@miDn!%3j]$LV$t4P*Ju(V9TtH+)7Zce*B18s"G*%Pod&mS(+YU:1i;:]f^f+Vh;+q#XINNjbRq]i-k!1!`[uF&trr\\91pd~>endstream
+Gatm:>Ar7S'RnB33"H>R%1[10I-FkiV-SjnBTiG8*bgJ>fL_f0;SE/.nbYl";UT1F((<KF9;9`!qp'C\6o4a0r\La7?Jj4i[h2%`h/=]6=\AG'd`qa0QOC5I[S.LDCk_=HRRM>qm\6Cs:2*$PAa,)kMp,O.FEc+O=un_q2Xenp,fW,ZBp?l/F*r=%HL$S]I42<:YNW]tano\FFNppe%HX-\S'=T`B(SaJ:cs[!oG?>@SM['c8b%C]=$(p/#J0q/pHL]_&$0AWb*MR,Yamm9p(?Nuk@.U?aEtI$U*))W.*ZA6?uZl4jr(m7ZY25r.d.bH$g'&<o$(:f(XQeYH-M>YcLF35ptQ`;$G-%P7p>Dp'S\68R&(ZlQWGr3&oV!V%MGb!l:?(OF$[5Ko_&ffpU67hDfDnG7B9s/)83>RHmZu%0Z@aD8_.`)@@fD'RW+Enm>S"R>pbJ_V(j#,hY*J9knU@iN`Z0./Sq=(;ELTNOd'GKl_EBan5ZKgONj(pTqs4Uh3ZRJ2:GQkG_PdI,;-`Q')0IhCL_X",oj]kK,4u6[G'AU8sS<rB;q'%FQLnBeHGY]0DM/KoVg]j1W#7/po)+s>,pOY[MA(3)+D*9>Bi!AYX^Bs"nXp8*ru6Fc$AXeX9SkMUAE2pTZJQq93OEMLC?gQ'ss).;#j^UZU9QD_i#Iu=VY5&deG4t]T!.<P8N+te__ER:EBW!GTq1mlS55a.8bU@3t0(h@imq0fb4i\V7`&0A)XGG6WA6?W5Ju&\(8n\bPC+$CJt:dSpj]^8+(e@i%e%P[S38b(ec,mg/i-AF)kp([Ot*5^PnL8#!a/n_-&BriVbjD6*Kff%/k0Y`<i#H=*V:i9df/LX*;%h?Tc(A4Om\TAJ6hM;4rA,iLW+MUHX7HN*\#bcRUMf"%[UPSGZ:2g<_9Te6MnA2-S1'H17(LN@8#]poa0Mil6(_lP\#8iRhs,LX\XR!tDTdn^,bR2KZ#4NKK"ss1\F>T;%(JS6'u;Ka%n(cB.j<o43d41K<qp=&5jW?)@7VRR0t%Sj%iL"J@D'&njUmCZ25jTX'hUO`*\G#Jf#X%1ctO.'1jOXJ2"&LMCl;%Su*CoZJ]UWDr:QeSEh\Osmp\ZjQ_%7LgQZZ)spP:O?[`NZ,1qKQpC$$NL[YK.BJ;BNWWm1X;nL`KgTteM)<E)BW"&SGKtTE%kLO+<)I21H70kX(I9&K*$`<;(*[Z&r+2^='ZZDd#V@R25Bm]3@8S(gS'\/`RHSp;eo1qObdB1s*:=aMs$&J^_01+l8c0B%(Y'568X-0UA+A]K='be8%QD_4"9md6:ht*Rcf0kllY8:hAP%jWZhhNq,f6_(2)59Z.Z]+'ZM:.ce.5<Nn@g6ctT(-qC,8@#[=aU'3cqBWe5JORQbT;[B7ln=5H5$)XD%B=,kZ_0VrT$LNkB]hKdCNSkFF+cH8bJ5_<ATF/g6b_[TE%NOuG))08i-N_^g6?FMQBNI^3OqNP?iqB#:C<)ne1Ha)4&WK4\k"%nc*.H!T!5l2VC%cLXI,%4F?^5:7M@!d0bCWUVi%"QZ]dec4Cm8cq!lFl@=02Xo+DP7(OZ&5'ijPd&T!iAhWU>JmQ<'qA;>,=aZ)Tj3u"Rk<gnPX71JIL+!9K'Vf`neN!IGQk_@M*tlFmtU4CP1BBKMt&<RENd99442!*U%GLRLp=!;&iF&>);+1%m$cnN'97!p1"kYl0XGV="n3I`[HAh=>o/LYsKu0B``_G7jJ9s3?%S`X^NofTN,lS_11Ppa=V(eHhCVcKBbP-:s2R?.bP3ZTQg>7)2*J$h$3_FP.%+LGKBA\b3%"^M^NZ52hdWH;]+&!Ch.0!7n^:<H7d+"`H0VYNubYTTs=0u(e00#BKC/".0aIdcB=M8n_J?Jk)^gig*QLLA\rfnSj@:P)J-n^\!*d-a]"rsCna7b]MbVJ$fA_C,esHo[f:V'U5Qbe=I"05~>endstream
 endobj
 xref
-0 34
+0 29
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
 0000000209 00000 n 
 0000000321 00000 n 
-0000000580 00000 n 
-0000000846 00000 n 
-0000001112 00000 n 
-0000001347 00000 n 
-0000001616 00000 n 
-0000001876 00000 n 
-0000002144 00000 n 
-0000002405 00000 n 
-0000002674 00000 n 
-0000002942 00000 n 
-0000003225 00000 n 
-0000003493 00000 n 
+0000000579 00000 n 
+0000000845 00000 n 
+0000001111 00000 n 
+0000001380 00000 n 
+0000001621 00000 n 
+0000001879 00000 n 
+0000002140 00000 n 
+0000002411 00000 n 
+0000002679 00000 n 
+0000002962 00000 n 
+0000003228 00000 n 
+0000003490 00000 n 
 0000003756 00000 n 
-0000004013 00000 n 
-0000004299 00000 n 
-0000004565 00000 n 
-0000004829 00000 n 
-0000005087 00000 n 
-0000005371 00000 n 
-0000005628 00000 n 
-0000005874 00000 n 
-0000006138 00000 n 
-0000006396 00000 n 
-0000006670 00000 n 
-0000006740 00000 n 
-0000007050 00000 n 
-0000007124 00000 n 
-0000010141 00000 n 
-0000012899 00000 n 
+0000004029 00000 n 
+0000004292 00000 n 
+0000004576 00000 n 
+0000004821 00000 n 
+0000005068 00000 n 
+0000005314 00000 n 
+0000005384 00000 n 
+0000005694 00000 n 
+0000005768 00000 n 
+0000008635 00000 n 
+0000011624 00000 n 
 trailer
 <<
 /ID 
-[<bcf680327ab59a6e4d9c09febdd51ff8><bcf680327ab59a6e4d9c09febdd51ff8>]
+[<5e0af59a4fc86d6704c7974f2b6edabf><5e0af59a4fc86d6704c7974f2b6edabf>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 29 0 R
-/Root 28 0 R
-/Size 34
+/Info 24 0 R
+/Root 23 0 R
+/Size 29
 >>
 startxref
-15966
+13673
 %%EOF
