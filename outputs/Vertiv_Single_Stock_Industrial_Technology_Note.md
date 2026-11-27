@@ -1,20 +1,18 @@
 # Vertiv: strong growth, a demanding valuation
 
-Yuyang Jiao | Independent public-equity research
+Yuyang Jiao | Equity research
 
-Information cutoff: **10 June 2026**. Revised: **27 November 2026** using the earlier information set.
+Information available by **10 June 2026**. Revised **27 November 2026**.
 
-## Investment view
+At the 10 June closing price of **$280.98**, I would keep Vertiv on a watchlist. Management's reaffirmed outlook supports substantial earnings growth, and the business has an opportunity to expand with data-centre infrastructure investment. The difficulty is the return available from that starting price. My base case combines 20% annual organic revenue growth from FY2025 to 2030 with a 26% adjusted operating margin and a 30x exit P/E. It produces **6.44% annualised price appreciation**, below the 10% hurdle I use to assess the investment.
 
-**I would keep Vertiv on a watchlist at the 10 June price of $280.98.** Q1 execution and management's May reaffirmation support the FY2026 earnings outlook. The price already assumes substantial growth, leaving the investment return sensitive to margins and the multiple investors will pay at exit.
+That conclusion rests on two questions. First, how much execution is required to deliver the earnings outlook? Second, how much of those earnings will become cash as customer funding and working capital change? Answering them makes the valuation judgment more useful: it shows which operating improvements could justify paying more and which disappointments would leave the shares exposed.
 
-At the 10 June regular-session close, the shares traded at **44.25x company-guidance EPS**. My base assumes 20% FY2025-2030 organic revenue CAGR, a 26% adjusted operating margin and a 30x exit P/E. This produces **6.44% annualised price appreciation** through 31 December 2030, below the 10% hurdle used in this study. I would look for a better entry price or evidence supporting higher long-term earnings.
+## The earnings outlook depends on a strong second half
 
-## 1. Operating evidence and the FY2026 base
+Vertiv reported Q1 revenue of $2,649.5m and adjusted operating profit of $550.9m. At its 19 May investor day, management reaffirmed FY2026 revenue guidance of $13.5-14.0bn, adjusted EPS of $6.30-6.40 and FCF of $2.1-2.3bn. I use this outlook as the operating base. Q1 execution and the subsequent reaffirmation provide a reasonable starting point, while the remaining quarterly requirements show where delivery risk sits. [Q1 results](https://s205.q4cdn.com/554782763/files/doc_financials/2026/q1/Vertiv-First-Quarter-2026-Earnings-Release.pdf); [May investor presentation](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf).
 
-Q1 revenue was $2,649.5m, adjusted operating profit $550.9m and FCF $652.8m. Management reaffirmed FY2026 guidance at the 19 May investor day: revenue $13.5-14.0bn, adjusted EPS $6.30-6.40 and FCF $2.1-2.3bn. Its longer-term objectives were 20-22% organic revenue CAGR through 2030, a 27%+ adjusted operating margin and 95-100% FCF conversion. The presentation used here was posted on 22 May. [Q1 results](https://s205.q4cdn.com/554782763/files/doc_financials/2026/q1/Vertiv-First-Quarter-2026-Earnings-Release.pdf); [investor day](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf).
-
-I use the revenue and operating-profit guidance as the FY2026 base. With the model's quarterly revenue phasing, H2 needs approximately **25.02% adjusted operating margin**, compared with Q2 guidance of 20.7-21.7%. Delivery of that second-half improvement is the main near-term test. Q2 revenue guidance is $3.25-3.45bn.
+Using Q2 guidance and the prior year's H2 revenue mix to phase the remaining sales, the model needs a **25.02% adjusted operating margin in H2**. Q2 margin guidance is 20.7-21.7%. The full-year outlook therefore relies on a meaningful improvement as volumes rise through the second half. Evidence on shipment mix, capacity utilisation and pricing relative to costs will matter more to that forecast than another statement of strong demand.
 
 | USD m, except EPS | Q1 actual | Q2 model | Q3 model | Q4 model | FY2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -23,37 +21,25 @@ I use the revenue and operating-profit guidance as the FY2026 base. With the mod
 | Adjusted EPS | 1.17 | 1.40 | 1.79 | 2.00 | 6.35 |
 | Free cash flow | 652.8 | 383.5 | 583.9 | 636.1 | 2,256.3 |
 
-Q1 contains reported results and Q2-Q4 contain model estimates. Annual EPS is calculated from annual earnings and weighted diluted shares. The model produces $2,256.3m FCF against a $2,200m guidance midpoint, using management's tax and capex planning inputs.
+Source: Q1 reported results and the [quarterly model](quarterly_forecasts.csv). Annual EPS uses annual earnings and weighted diluted shares.
 
-## 2. How the quarterly model works
+To test the delivery requirement, the model follows the $15bn opening order cohort separately from other business. I assume that cohort supplies 85% of Q1 revenue and that 70% is delivered during FY2026. These allocation assumptions allow delays to move through revenue, profit and inventory. Other business stays fixed in the sensitivity, so delivery changes flow directly into quarterly revenue. Delaying 20% of scheduled cohort deliveries in each forecast quarter reduces annual adjusted EPS by approximately **$0.52** and FCF by **$432.1m**. Some work moves into later quarters; work still outstanding at year-end remains in the order balance. [Delivery sensitivity](one_factor_sensitivity.csv).
 
-- **Revenue:** track the $15bn opening order cohort separately from other business. I assume this cohort accounts for 85% of Q1 revenue and that 70% of the opening cohort is delivered during FY2026. Other business is calibrated to guidance and held fixed when testing delivery changes, so delays feed through to revenue. Delayed work carries forward, with cancellations and year-end remaining orders recorded separately.
-- **Operating profit and EPS:** use Q2 margin guidance and part of the 2025 seasonal recovery to set the base. Revenue changes contribute at an assumed incremental margin, alongside pricing, cost and execution adjustments. Subtract interest and tax to derive adjusted earnings, then divide by diluted shares. The extent to which the seasonal recovery repeats is an editable assumption.
-- **Cash flow:** bridge GAAP net income to CFO through non-cash items and operating balances, then deduct capex and capitalised software. Receivable, inventory and payable days and customer advances can move cash without changing EPS. Restricted cash, acquisition consideration, leases and restructuring balances are excluded from revenue-scaled operating balances.
+The practical question is whether capacity and customer projects support the required shipment schedule. A grid-connection delay may affect a supplier at different stages depending on shipment, acceptance and payment terms. Those milestones need to be established before changing the revenue forecast. This is also why I would monitor product and plant delivery evidence alongside the headline order position.
 
-The cash-flow model includes approximately $730.2m cash tax and $481.4m net capex. Q1 cash tax is estimated from the accounting data. The forecast covers earnings and operating cash flow, with acquisitions, detailed lease schedules and financing transactions outside its scope. See the [assumptions](../data/model_assumptions.json) and [quarterly model](../src/quarterly_model.py).
+## Customer advances make cash conversion a separate judgment
 
-## 3. Cash conversion and customer advances
+Even if deliveries and margins meet the earnings plan, cash can follow a different path. Q1 FCF was $652.8m, while the cash-flow statement recorded a **$651.2m inflow from deferred revenue**. Customer advances are therefore a material source of funding. Management also identifies them as part of its cash-conversion strategy. Their value depends on whether advance coverage can be sustained as the company delivers the associated equipment and takes new orders. [Q1 cash-flow statement](https://s205.q4cdn.com/554782763/files/doc_financials/2026/q1/Vertiv-First-Quarter-2026-Earnings-Release.pdf); [investor-day cash discussion](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf).
 
-Q1 deferred revenue supplied **$651.2m of cash inflow**, alongside reported FCF of $652.8m. Customer advances are a substantial source of funding and part of management's cash-conversion strategy. I test how FCF changes as advance coverage moves relative to sales, holding the other working-capital assumptions fixed. [Q1 cash-flow statement](https://s205.q4cdn.com/554782763/files/doc_financials/2026/q1/Vertiv-First-Quarter-2026-Earnings-Release.pdf); [May cash-conversion discussion](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf).
+I test that dependency by returning Q2-Q4 deferred revenue as a share of quarterly sales to its FY2025 Q4 level. Holding the other assumptions fixed, model FCF falls from **$2,256.3m to $1,655.6m**, a reduction of approximately **$601m, or 26.6%**. EPS is unchanged. Retaining Q1 coverage throughout the forecast raises FCF to approximately $2,857.1m. This wide cash range around the same earnings result is the strongest reason to follow payment terms and advance coverage closely. [Cash sensitivities](one_factor_sensitivity.csv).
 
-Returning Q2-Q4 deferred revenue / quarterly sales to the FY2025 Q4 level reduces model FCF by **$600.7m (26.6%)**, from $2,256.3m to $1,655.6m, with EPS unchanged. Keeping Q1 coverage raises FCF to approximately $2,857.1m. Each sensitivity changes one input while holding the rest of the base case fixed.
+The mechanism extends to collections and inventory. One additional receivable day reduces model FCF by $43.7m with EPS unchanged. A company can consequently deliver its profit guidance while cash conversion weakens through slower collection or lower customer funding. For the investment case, I would want evidence that higher shipments are accompanied by durable advance terms and controlled working-capital needs. The model's $2,256.3m FCF estimate sits near the $2,200m guidance midpoint, but that proximity alone says little about its resilience.
 
-| Change in Q2-Q4; other inputs fixed | EPS change | FCF change, USD m |
-| --- | --- | --- |
-| Delay 20% of scheduled cohort delivery each forecast quarter | -0.52 | -432.1 |
-| DSO +1 day | +0.00 | -43.7 |
-| Deferred revenue / quarterly sales at FY2025 Q4 level | +0.00 | -600.7 |
+## The starting multiple leaves a demanding return requirement
 
-The advance-coverage and collection-day tests show how cash can weaken while earnings hold up. Delivery delays affect both earnings and cash. The [sensitivity table](one_factor_sensitivity.csv) and [calculation](../src/sensitivity.py) show each effect.
+These operating and cash risks have to be assessed against the price. The 10 June regular-session close represents **44.25x the $6.35 company-guidance EPS midpoint** and a **2.09% yield on base-model FCF**. Eaton trades at 28.28x its own guidance midpoint on the same date. Business mix, growth and accounting differences limit that comparison, although it illustrates the size of the valuation premium attached to Vertiv. [Historical prices](../sources/market/price_evidence.csv); [Eaton guidance](https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q1/q1-2026-earnings-complete.pdf).
 
-## 4. Valuation and reverse expectations
-
-The market anchor is the **10 June 2026 New York regular-session Close**, excluding dividend-adjusted Close. Market-cap and EV estimates use the last disclosed 384.109m ordinary shares and March cash/debt; EPS uses diluted shares. This produces a market-cap proxy of $107.927bn, EV proxy of $108.698bn and base-model FCF yield of **2.09%**. [Selected price evidence](../sources/market/price_evidence.csv); [share count and balance sheet](https://www.sec.gov/Archives/edgar/data/1674101/000162828026026556/vrt-20260331.htm).
-
-Eaton's same-date company-guidance P/E is 28.28x, versus Vertiv's 44.25x. Vertiv therefore starts at a substantial premium to this reference company. Differences in business mix, growth and accounting limit the comparison, so I assess the investment return using Vertiv's own earnings scenarios. [Eaton Q1 guidance](https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q1/q1-2026-earnings-complete.pdf).
-
-The long-term base uses the low end of management's growth ambition and a margin one percentage point below its 27% threshold. I assume a **30x exit P/E** and assess the result against a **10% annual price-return hurdle**. A 30x multiple allows a continuing growth premium while stepping down from the starting valuation. The sensitivity tests show how much the return depends on this choice.
+Management's longer-term objectives are 20-22% organic revenue CAGR through 2030, an adjusted operating margin of 27% or more, and 95-100% FCF conversion. My base takes the lower end of the growth range and a 26% margin, allowing some shortfall against the margin ambition. I use a 30x exit P/E to test what happens if the premium moderates as the business matures. This multiple is a judgment, so the return needs to be examined across several exit valuations. [Management objectives](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf); [valuation assumptions](../data/valuation_inputs.json).
 
 | 2030 case | Growth CAGR | Adj. margin | Exit P/E | Adj. EPS | Annual price return |
 | --- | --- | --- | --- | --- | --- |
@@ -61,25 +47,20 @@ The long-term base uses the low end of management's growth ambition and a margin
 | Delivery and cash stress | 15% | 23% | 25x | $8.90 | -4.99% |
 | Faster conversion | 22% | 28% | 35x | $14.56 | 13.95% |
 
-The base implies a $373.42 end-2030 price. At the $280.98 entry price, meeting a 10% price-return hurdle requires **34.86x exit P/E** under the same earnings assumptions. At a 30x exit, an entry price of **$241.83** would meet that hurdle over the same period. To meet it from $280.98 while retaining a 30x exit requires approximately 23.65% revenue CAGR at a 26% margin, or a 30.21% margin at 20% growth.
+Source: [valuation model](valuation_scenarios.csv). Returns run from 10 June 2026 to 31 December 2030 and exclude interim dividends.
 
-The horizon is 4.5585 years and returns measure price appreciation, excluding interim dividends. The model applies 24% tax to GAAP pretax earnings before adding back intangible amortisation, assumes 3m annual share dilution to 404m shares, and holds amortisation and interest flat. Cases are presented individually, with repurchases and accumulated cash outside the valuation. Applying management's 21% growth midpoint and 27% margin threshold to the same model gives $13.47 EPS and 8.30% annual price appreciation at 30x.
+The base delivers $12.45 of adjusted EPS in 2030, approximately twice the FY2026 guidance midpoint. A 30x multiple puts the endpoint price at $373.42. Spread over the 4.5585-year holding period, that produces the 6.44% annual price return. Substantial earnings growth is already required to reach this result, which leaves limited room for a weaker operating outcome if the exit multiple also compresses.
 
-## 5. What I would monitor
+Keeping the base earnings fixed makes the valuation dependence particularly clear. At a 25x exit P/E, annual price appreciation is **2.27%**; at 35x, it is **10.10%**. Meeting the 10% hurdle requires **34.86x**, or an entry price of **$241.83** if the exit remains at 30x. Alternatively, starting at $280.98 with a 30x exit requires approximately 23.65% revenue CAGR at a 26% margin, or a 30.21% margin at 20% growth. Those operating requirements exceed the corresponding base assumptions by enough to matter. [Return sensitivities and reverse calculations](investment_view.json).
 
-| Question | Evidence to monitor | Model implication |
-| --- | --- | --- |
-| Can the H2 earnings ramp be delivered? | Q2 execution versus revenue/margin guidance; later shipment mix, capacity utilisation and pricing/cost evidence | Revisit delivery phasing and the 25.02% H2 margin requirement |
-| Is customer funding durable? | Advance-payment terms, deferred-revenue coverage, receivable collection and inventory build | Revisit FCF independently of EPS |
-| Does capacity convert into profitable shipments? | Product/plant-specific ramp evidence and EMEA recovery | Reassess growth and margins using the relevant product and plant data |
-| Does the price compensate for execution risk? | Historical entry valuation versus the selected growth, margin and exit-P/E combination | Reassess the return hurdle and watchlist stance |
+The adverse case shows how the risks can reinforce each other. Slower deliveries and weaker growth reduce operating leverage, while a lower multiple compounds the earnings shortfall. Its 15% growth, 23% margin and 25x exit assumptions produce a negative annual price return despite continued business expansion. The faster case requires both stronger earnings and a persistent valuation premium. I would need evidence on each before giving it greater weight.
 
-For equipment suppliers, the effect of a grid delay depends on the project's shipment, acceptance and payment milestones. Product revenue is often recognised on shipment or delivery. I would check those terms when assessing the earnings effect of a delayed connection. The companion [Grid study](https://github.com/YuyangJiaoCaelis/ai-data-centre-grid-monitor) examines the economics of shifting data-centre workloads.
+## What would change the investment judgment
 
-## Sources, reproducibility and version
+The next useful evidence is Q2 execution against the $3.25-3.45bn revenue and 20.7-21.7% margin guidance. Delivery within that range would support the current-year base; evidence of the subsequent margin ramp would strengthen confidence in H2. I would then assess whether deferred-revenue coverage and collections are keeping pace with shipments. Progress on both earnings and cash would make the longer-term assumptions easier to sustain.
 
-The [financial source table](../data/source_financials.csv) links observations to issuer documents, and [source decisions](../sources/source_decisions.json) explain differences between disclosures. Q3 2025 CFO/FCF use the revised $482.7m/$436.0m series published before the cutoff. The initial $508.7m/$462.0m values remain in the source record. Q4 GAAP operating profit uses the reconciled $579.9m value. Derived quarterly amounts are labelled in the data.
+At the June price, I would still seek stronger support for the earnings or exit valuation required by the return hurdle. A lower entry price would improve the calculation directly. Stronger evidence on sustained margins and growth could improve it through earnings. Conversely, weakening advance coverage alongside a delayed H2 ramp would reduce confidence in both profit delivery and cash generation. This is the basis for the watchlist stance and the evidence I would use to revisit it.
 
-The repository provides [the editable workbook](Vertiv_Investment_Model_2026-06-10_v3.xlsx), [numerical results](investment_view.json), source text snapshots and [run instructions](../README.md). Source URLs and publication dates are retained in the [ledger](../sources/source_ledger.json). The workbook and report represent the published default assumptions; changed inputs require refreshed outputs and review of the written view.
+## Model and sources
 
-The report was revised in November using information available by 10 June 2026. Earlier public files are preserved in [the original-version archive](../archive/2026-06-10/README.md).
+The [workbook](Vertiv_Investment_Model_2026-06-10_v3.xlsx) and [Python model](../src/quarterly_model.py) use management's tax and capex planning inputs. Long-term earnings apply 24% tax to GAAP pretax profit, add back intangible amortisation and assume annual dilution of 3m shares to 404m. Interest and amortisation stay flat; repurchases, acquisitions and accumulated cash are outside the valuation. The [source register](../SOURCES.md) documents disclosures and historical revisions. The [original version](../archive/2026-06-10/README.md) remains archived.

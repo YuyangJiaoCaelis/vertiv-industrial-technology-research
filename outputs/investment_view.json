@@ -939,7 +939,7 @@
   "checks": {
     "market_observation_matches_cutoff": true,
     "all_company_evidence_before_cutoff": true,
-    "EPS_uses_diluted_not_outstanding_shares": true,
+    "EPS_reconciles_to_diluted_shares": true,
     "base_aftertax_bridge": true,
     "hurdle_entry_price_reconciles": true,
     "required_PE_reconciles": true,

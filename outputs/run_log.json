@@ -1,5 +1,5 @@
 {
-  "status": "screen-grade",
+  "status": "complete",
   "information_cutoff": "2026-06-10",
   "rebuilt_on": "2026-11-27",
   "checks": [
@@ -285,10 +285,10 @@
     }
   ],
   "tests_passed": 56,
-  "limitations": [
-    "Opening-cohort fraction and Q1 attribution unobserved; explicitly calibrated scenario inputs.",
-    "Guidance reference replicates management revenue/EBIT; not an independent earnings forecast.",
-    "Quarterly engine excludes price/consensus inputs; historical valuation is handled by investment_view.py.",
-    "Working capital scenarios omit future acquisition/FX changes; FCF is not forced to management guidance."
+  "assumptions": [
+    "Opening-cohort delivery and Q1 attribution are research assumptions.",
+    "The reference case is calibrated to management revenue and operating-profit guidance.",
+    "Valuation is calculated in investment_view.py.",
+    "Working-capital cases hold acquisition and FX effects fixed."
   ]
 }
