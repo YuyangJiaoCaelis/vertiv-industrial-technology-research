@@ -1,43 +1,50 @@
-# Vertiv Single-Stock Industrial Technology Research
+# Vertiv: earnings, cash flow and valuation
 
-## Research Question
+Independent public-equity research by **Yuyang Jiao**.
 
-How can AI data-centre demand translate into Vertiv's revenue visibility, margin scalability and valuation risk?
+**Question:** can strong AI infrastructure growth deliver an attractive investment return at Vertiv's starting valuation?
 
-## What This Builds
+**View:** constructive on the business, valuation-cautious at the **10 June 2026 close of $280.98**. The quarterly base adopts management's reaffirmed FY2026 operating outlook; the independent analysis tests cash conversion and the growth, margins and exit valuation required to meet a return hurdle.
 
-This folder contains a concise single-stock research note on Vertiv Holdings Co. (`VRT`) designed to complement the broader AI data-centre grid constraint project.
+Information cutoff: **10 June 2026**. Revised **27 November 2026** using that earlier information set.
 
-The project converts public company evidence into:
+## Read the research
 
-- a backlog-to-revenue conversion framework;
-- a revenue, margin and free-cash-flow driver bridge;
-- a simple base/upside/downside scenario table;
-- an investor-style debate around demand visibility, execution risk and valuation risk.
+- **[Research report](outputs/Vertiv_Single_Stock_Industrial_Technology_Note.md)** - operating evidence, quarterly financial model, cash sensitivity and valuation judgment.
+- **[Download the PDF](outputs/Vertiv_Research_Note.pdf)**.
+- **[Editable Excel model](outputs/Vertiv_Investment_Model_2026-06-10_v3.xlsx)** - quarterly revenue/EPS/FCF and long-term valuation; use `Assumptions!E4` to select a case.
+- [Source register](SOURCES.md), [financial evidence](data/source_financials.csv) and [historical price evidence](sources/market/price_evidence.csv).
 
-## Current Outputs
+## What the analysis establishes
 
-- `outputs/Vertiv_Single_Stock_Industrial_Technology_Note.md`
-- `outputs/vertiv_driver_summary.csv`
-- `outputs/vertiv_scenario_table.csv`
-- `figures/vertiv_driver_bridge.png`
+1. **Earnings and cash are different risks.** Returning customer-advance coverage to its FY2025 Q4 level reduces model FCF by **$601m (26.6%)**, with EPS unchanged. The comparison holds other reference inputs fixed.
+2. **Growth alone does not settle valuation.** At 20% FY2025-2030 organic revenue CAGR, 26% adjusted operating margin and a 30x exit P/E, the base implies **6.44% annualised price appreciation** through end-2030, below an assumed 10% hurdle. Reaching that hurdle requires a **34.86x exit P/E** under the same earnings assumptions.
+3. **The operating base is explicit.** FY2026 revenue of $13.75bn, adjusted EPS of approximately $6.35 and model FCF of $2.256bn connect order delivery, margin assumptions, tax, working capital and capex. They are conditional estimates, not reported results or a consensus forecast.
 
-## How To Run
+## Reproduce the calculations
 
-Install dependencies:
+Python 3.10+; the numerical models use only the standard library.
+
+```bash
+python3 -B src/quarterly_model.py
+python3 -B src/investment_view.py
+python3 -B src/sensitivity.py
+python3 -B src/build_report.py
+```
+
+Outputs include [quarterly forecasts](outputs/quarterly_forecasts.csv), [one-factor sensitivities](outputs/one_factor_sensitivity.csv), [valuation scenarios](outputs/valuation_scenarios.csv) and the report. To rebuild the PDF, install the optional dependency and run:
 
 ```bash
 python3 -m pip install -r requirements.txt
+python3 src/render_report.py outputs/Vertiv_Single_Stock_Industrial_Technology_Note.md outputs/Vertiv_Research_Note.pdf
 ```
 
-Generate outputs:
+The Excel workbook is independently editable and matches the published default model. Python scripts regenerate numerical outputs and the report; they do not overwrite the workbook. Changed assumptions require a fresh check of the workbook and written view. `data/model_assumptions.json` and `data/valuation_inputs.json` hold the quarterly and long-term cases.
 
-```bash
-python3 src/build_vertiv_single_stock_note.py
-```
+## Scope and version
 
-The script reads `data/vertiv_financial_inputs.csv`, calculates driver metrics and scenarios, writes CSV outputs, builds a chart, then generates the Markdown note. It also creates a local DOCX version for offline review; the repository keeps the public Markdown/CSV/PNG artifacts under version control.
+Reported facts, management guidance and research assumptions are separated. The valuation is an endpoint P/E and price-return framework, not a full DCF or twelve-month price target. The price-return figures exclude interim dividends. Opening-order attribution and conversion are assumptions; the cash bridge still uses management's tax/capex planning inputs.
 
-## Scope Boundaries
+The [original public version](archive/2026-06-10/README.md) is preserved with its code and outputs. Its earlier mechanical EPS scenarios and market snapshot are superseded. This revision is a November reconstruction, not a backdated June forecast.
 
-This is a self-directed research exercise. It uses public company disclosures and a market-data snapshot. It does not include licensed consensus, detailed segment modelling, expert calls or a formal target price.
+Companion project: [Data-centre power constraints and flexibility economics](https://github.com/YuyangJiaoCaelis/ai-data-centre-grid-monitor).

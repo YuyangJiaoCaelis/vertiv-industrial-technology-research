@@ -1,0 +1,347 @@
+{
+  "information_cutoff": "2026-06-10",
+  "market_convention": "Regular-session close for June10 2026, America/New_York (EDT UTC\u221204:00), end-of-day. Makes EOD convention explicit; it does not claim the original undated-intraday June10 draft had access before close.",
+  "reconstructed_on": "2026-11-27",
+  "canonical_prices": {
+    "VRT": 280.98,
+    "ETN": 375.46
+  },
+  "previous_session_prices": {
+    "VRT": 289.52,
+    "ETN": 401.72
+  },
+  "price_field_policy": "Use quote.close / table Close, excluding cash-dividend-adjusted adjclose. Yahoo labels Close as split-adjusted. No split adjustment is inferred or applied by this project; raw provider Close is used and corroborates other providers. Avoid calling it a total-return series or using retrieval-date adjustedclose.",
+  "source_independence": "Cross-provider corroboration; upstream vendor independence has not been established.",
+  "price_records": [
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-09",
+      "currency": "USD",
+      "provider": "Yahoo chart",
+      "close": 289.52,
+      "adjusted_close_not_used": 289.2335205078125,
+      "file": "yahoo_vrt_jun09_jun10_chart.json"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-10",
+      "currency": "USD",
+      "provider": "Yahoo chart",
+      "close": 280.98,
+      "adjusted_close_not_used": 280.7019958496094,
+      "file": "yahoo_vrt_jun09_jun10_chart.json"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-10",
+      "currency": "USD",
+      "provider": "ChartExchange",
+      "close": 280.98,
+      "adjusted_close_not_used": "",
+      "file": "chartexchange_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-09",
+      "currency": "USD",
+      "provider": "ChartExchange",
+      "close": 289.52,
+      "adjusted_close_not_used": "",
+      "file": "chartexchange_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-04-22",
+      "currency": "USD",
+      "provider": "ChartExchange",
+      "close": 305.14,
+      "adjusted_close_not_used": "",
+      "file": "chartexchange_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-02-11",
+      "currency": "USD",
+      "provider": "ChartExchange",
+      "close": 248.51,
+      "adjusted_close_not_used": "",
+      "file": "chartexchange_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2025-12-31",
+      "currency": "USD",
+      "provider": "ChartExchange",
+      "close": 162.01,
+      "adjusted_close_not_used": "",
+      "file": "chartexchange_vrt_history.html"
+    },
+    {
+      "symbol": "ETN",
+      "session_date": "2026-06-09",
+      "currency": "USD",
+      "provider": "Yahoo chart",
+      "close": 401.72,
+      "adjusted_close_not_used": 399.5071716308594,
+      "file": "yahoo_etn_jun09_jun10_chart.json"
+    },
+    {
+      "symbol": "ETN",
+      "session_date": "2026-06-10",
+      "currency": "USD",
+      "provider": "Yahoo chart",
+      "close": 375.46,
+      "adjusted_close_not_used": 373.3918151855469,
+      "file": "yahoo_etn_jun09_jun10_chart.json"
+    },
+    {
+      "symbol": "ETN",
+      "session_date": "2026-06-10",
+      "currency": "USD",
+      "provider": "ChartExchange",
+      "close": 375.46,
+      "adjusted_close_not_used": "",
+      "file": "chartexchange_etn_history.html"
+    },
+    {
+      "symbol": "ETN",
+      "session_date": "2026-06-09",
+      "currency": "USD",
+      "provider": "ChartExchange",
+      "close": 401.72,
+      "adjusted_close_not_used": "",
+      "file": "chartexchange_etn_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-10",
+      "currency": "USD",
+      "provider": "Yahoo historical table",
+      "close": 280.98,
+      "adjusted_close_not_used": 280.7,
+      "file": "yahoo_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-09",
+      "currency": "USD",
+      "provider": "Yahoo historical table",
+      "close": 289.52,
+      "adjusted_close_not_used": 289.23,
+      "file": "yahoo_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-04-22",
+      "currency": "USD",
+      "provider": "Yahoo historical table",
+      "close": 305.14,
+      "adjusted_close_not_used": 304.84,
+      "file": "yahoo_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-02-11",
+      "currency": "USD",
+      "provider": "Yahoo historical table",
+      "close": 248.51,
+      "adjusted_close_not_used": 248.21,
+      "file": "yahoo_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2025-12-31",
+      "currency": "USD",
+      "provider": "Yahoo historical table",
+      "close": 162.01,
+      "adjusted_close_not_used": 161.81,
+      "file": "yahoo_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-10",
+      "currency": "USD",
+      "provider": "QuiverQuant",
+      "close": 280.98,
+      "adjusted_close_not_used": 280.85,
+      "file": "quiver_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-06-09",
+      "currency": "USD",
+      "provider": "QuiverQuant",
+      "close": 289.52,
+      "adjusted_close_not_used": 289.39,
+      "file": "quiver_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-04-22",
+      "currency": "USD",
+      "provider": "QuiverQuant",
+      "close": 305.14,
+      "adjusted_close_not_used": 305.0,
+      "file": "quiver_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2026-02-11",
+      "currency": "USD",
+      "provider": "QuiverQuant",
+      "close": 248.51,
+      "adjusted_close_not_used": 248.34,
+      "file": "quiver_vrt_history.html"
+    },
+    {
+      "symbol": "VRT",
+      "session_date": "2025-12-31",
+      "currency": "USD",
+      "provider": "QuiverQuant",
+      "close": 162.01,
+      "adjusted_close_not_used": 161.9,
+      "file": "quiver_vrt_history.html"
+    }
+  ],
+  "balance_sheet_anchors": [
+    {
+      "metric": "ordinary_shares_outstanding",
+      "period": "2026-04-20",
+      "value": 384.108816,
+      "unit": "million_shares",
+      "source_id": "vrt_q1_2026_10q",
+      "source_publication": "2026-04-22",
+      "locator": "Form10Q cover; shares outstanding as of April20",
+      "meaning": "Latest outstanding share count found in archived cutoff source set; lagged denominator proxy for June10 marketcap, not diluted weighted-average EPS shares"
+    },
+    {
+      "metric": "ordinary_shares_outstanding",
+      "period": "2026-03-31",
+      "value": 383.954111,
+      "unit": "million_shares",
+      "source_id": "vrt_q1_2026_10q",
+      "source_publication": "2026-04-22",
+      "locator": "Form10Q p4 condensed balance sheet common-stock row"
+    },
+    {
+      "metric": "ordinary_shares_outstanding",
+      "period": "2025-12-31",
+      "value": 382.55368,
+      "unit": "million_shares",
+      "source_id": "vrt_q1_2026_10q",
+      "source_publication": "2026-04-22",
+      "locator": "Form10Q p4 comparative condensed balance sheet common-stock row"
+    },
+    {
+      "metric": "cash_and_cash_equivalents",
+      "period": "2026-03-31",
+      "value": 2150.6,
+      "unit": "USD_m",
+      "source_id": "vrt_q1_2026_10q",
+      "source_publication": "2026-04-22",
+      "locator": "Form10Q p4 condensed balance sheet"
+    },
+    {
+      "metric": "current_debt",
+      "period": "2026-03-31",
+      "value": 0.0,
+      "unit": "USD_m",
+      "source_id": "vrt_q1_2026_10q",
+      "source_publication": "2026-04-22",
+      "locator": "Form10Q p4 condensed balance sheet"
+    },
+    {
+      "metric": "long_term_debt",
+      "period": "2026-03-31",
+      "value": 2922.2,
+      "unit": "USD_m",
+      "source_id": "vrt_q1_2026_10q",
+      "source_publication": "2026-04-22",
+      "locator": "Form10Q p4 condensed balance sheet; carrying amount rather than principal"
+    },
+    {
+      "metric": "net_debt_carrying_amount_proxy",
+      "period": "2026-03-31",
+      "value": 771.6,
+      "unit": "USD_m",
+      "source_id": "vrt_q1_2026_10q",
+      "source_publication": "2026-04-22",
+      "locator": "derived2922.2+0\u22122150.6; lease obligations excluded",
+      "classification": "derived; not marketvalue debt or exact June10 position"
+    }
+  ],
+  "historical_guidance_multiple_context": [
+    {
+      "date": "2026-02-11",
+      "close": 248.51,
+      "fy2026_adjusted_eps_guidance_midpoint": 6.02,
+      "price_to_same_year_guidance": 41.28073089700997,
+      "guidance_source_id": "vrt_q4_2025",
+      "guidance_published_on": "2026-02-11",
+      "classification": "derived from historical close and then-current FY2026 company guidance; not NTM or consensus"
+    },
+    {
+      "date": "2026-04-22",
+      "close": 305.14,
+      "fy2026_adjusted_eps_guidance_midpoint": 6.35,
+      "price_to_same_year_guidance": 48.05354330708661,
+      "guidance_source_id": "vrt_q1_2026",
+      "guidance_published_on": "2026-04-22",
+      "classification": "derived from historical close and then-current FY2026 company guidance; not NTM or consensus"
+    },
+    {
+      "date": "2026-06-10",
+      "close": 280.98,
+      "fy2026_adjusted_eps_guidance_midpoint": 6.35,
+      "price_to_same_year_guidance": 44.248818897637804,
+      "guidance_source_id": "vrt_q1_2026",
+      "guidance_published_on": "2026-04-22",
+      "classification": "derived from historical close and then-current FY2026 company guidance; not NTM or consensus"
+    }
+  ],
+  "exclusions": [
+    "Ignore current quote metadata and all dates after June10 in archived raw pages/JSON metadata.",
+    "Ignore ChartExchange ChangeSince field because it compares historical date to retrieval-date quote.",
+    "Do not use Yahoo adjclose, which reflects later dividend adjustments and changes between retrieval dates.",
+    "Do not use original June9 Yahoo marketcap, EV or forwardPE snapshot as independently recovered consensus."
+  ],
+  "peer_guidance_anchors": [
+    {
+      "symbol": "ETN",
+      "period": "2026FY",
+      "metric": "adjusted_eps_guidance",
+      "low": 13.05,
+      "high": 13.5,
+      "midpoint": 13.275,
+      "unit": "USD_per_share",
+      "source_id": "etn_q1_2026_earnings",
+      "publication_date": "2026-05-05",
+      "locator": "PDFp1\u20132 andp10 guidance reconciliation",
+      "classification": "company guidance"
+    },
+    {
+      "symbol": "ETN",
+      "period": "2026FY",
+      "metric": "organic_revenue_growth_guidance",
+      "low": 0.09,
+      "high": 0.11,
+      "midpoint": 0.1,
+      "unit": "fraction",
+      "source_id": "etn_q1_2026_earnings",
+      "publication_date": "2026-05-05",
+      "locator": "PDFp2",
+      "classification": "company guidance"
+    }
+  ],
+  "peer_valuation_context": {
+    "symbol": "ETN",
+    "date": "2026-06-10",
+    "close": 375.46,
+    "fy2026_adjusted_eps_guidance_midpoint": 13.275,
+    "price_to_guidance_eps": 28.283239171374763,
+    "vrt_price_to_guidance_eps": 44.248818897637804,
+    "vrt_premium": 0.5644890823686728,
+    "interpretation": "One contextual peer; not a peer median or direct fair-value multiple. Different end-market mix, growth and leverage matter. Eaton adjustedEPS excludes after-tax charges (PDFp7andp10); Vertiv tax treatment/addbacks differ, limiting nonGAAP comparability. No current consensus or NTM estimate is used."
+  },
+  "publication_note": "Selected dated observations and source URLs are published in price_evidence.csv; later quote metadata is excluded from model inputs."
+}

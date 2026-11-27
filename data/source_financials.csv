@@ -1,0 +1,795 @@
+metric,period,value,unit,source_id,classification,locator,notes
+revenue_products,2025Q1,1649.7,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2024Q1,1270.3,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2025Q1,386.3,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2024Q1,368.8,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+revenue,2025Q1,2036.0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+revenue,2024Q1,1639.1,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2025Q1,1112.1,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2024Q1,846.3,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2025Q1,237.4,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2024Q1,226.4,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+cogs,2025Q1,1349.5,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+cogs,2024Q1,1072.7,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+sga,2025Q1,346.3,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+sga,2024Q1,314.0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2025Q1,46.0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2024Q1,46.0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2025Q1,1.1,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2024Q1,0.3,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2025Q1,2.6,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2024Q1,3.2,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2025Q1,-0.2,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2024Q1,0.3,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2025Q1,290.7,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2024Q1,202.6,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2025Q1,265.4,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2024Q1,-13.0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2025Q1,164.5,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2024Q1,-5.9,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2025Q1,0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2024Q1,0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2025Q1,25.3,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2024Q1,39.0,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2025Q1,100.9,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2024Q1,-7.1,USD_m,vrt_q1_2025,reported_gaap,PDF p6: income statement,
+gaap_eps,2025Q1,0.42,USD_per_share,vrt_q1_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2024Q1,-0.02,USD_per_share,vrt_q1_2025,reported_gaap,PDF p6: diluted EPS,
+diluted_shares,2025Q1,390.10965,million_shares,vrt_q1_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2024Q1,379.135184,million_shares,vrt_q1_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+cf_depreciation,2025Q1,22.9,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2024Q1,19.8,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2025Q1,48.7,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2024Q1,48.9,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2025Q1,33.3,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2024Q1,-7.6,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2025Q1,2.2,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2024Q1,2.1,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2025Q1,11.2,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2024Q1,9.2,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2025Q1,-4.8,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2024Q1,-99.7,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_other_noncash,2025Q1,25.3,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2024Q1,-5.9,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2025Q1,81.6,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2024Q1,9.9,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2025Q1,-128.6,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2024Q1,-106.5,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2025Q1,-29.5,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2024Q1,-31.7,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2025Q1,86.5,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2024Q1,9.8,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2025Q1,23.4,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2024Q1,100.0,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2025Q1,-79.6,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2024Q1,-68.5,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2025Q1,41.4,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2024Q1,-12.7,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2025Q1,0.0,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2024Q1,176.6,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2025Q1,0,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2024Q1,0,USD_m,vrt_q1_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cfo,2025Q1,303.3,USD_m,vrt_q1_2025,reported_gaap,PDF p12: non-GAAP reconciliation,
+cfo,2024Q1,137.5,USD_m,vrt_q1_2025,reported_gaap,PDF p12: non-GAAP reconciliation,
+capex,2025Q1,36.5,USD_m,vrt_q1_2025,reported_gaap,PDF p12: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2024Q1,35.8,USD_m,vrt_q1_2025,reported_gaap,PDF p12: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2025Q1,2.3,USD_m,vrt_q1_2025,reported_gaap,PDF p12: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2024Q1,0.7,USD_m,vrt_q1_2025,reported_gaap,PDF p12: non-GAAP reconciliation,Capex/software recorded as positive spend.
+adjusted_fcf,2025Q1,264.5,USD_m,vrt_q1_2025,company_non_gaap,PDF p12: non-GAAP reconciliation,
+adjusted_fcf,2024Q1,101.0,USD_m,vrt_q1_2025,company_non_gaap,PDF p12: non-GAAP reconciliation,
+adjusted_operating_profit,2025Q1,336.7,USD_m,vrt_q1_2025,company_non_gaap,PDF p12: non-GAAP reconciliation,
+adjusted_operating_profit,2024Q1,248.6,USD_m,vrt_q1_2025,company_non_gaap,PDF p12: non-GAAP reconciliation,
+adjusted_net_interest,2025Q1,25.3,USD_m,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2025Q1,61.4,USD_m,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2025Q1,250.0,USD_m,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2025Q1,0.64,USD_per_share,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2024Q1,39.0,USD_m,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2024Q1,40.8,USD_m,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2024Q1,168.8,USD_m,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2024Q1,0.43,USD_per_share,vrt_q1_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+revenue_products,2025Q2,2166.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2024Q2,1555.2,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2025H1,3815.7,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2024H1,2825.5,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2025Q2,472.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2024Q2,397.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2025H1,858.4,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2024H1,766.4,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue,2025Q2,2638.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue,2024Q2,1952.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue,2025H1,4674.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+revenue,2024H1,3591.9,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2025Q2,1470.3,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2024Q2,963.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2025H1,2582.4,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2024H1,1809.3,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2025Q2,271.2,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2024Q2,248.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2025H1,508.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2024H1,475.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs,2025Q2,1741.5,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs,2024Q2,1211.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs,2025H1,3091.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+cogs,2024H1,2284.3,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+sga,2025Q2,395.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+sga,2024Q2,363.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+sga,2025H1,741.9,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+sga,2024H1,677.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2025Q2,46.9,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2024Q2,45.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2025H1,92.9,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2024H1,91.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2025Q2,1.9,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2024Q2,-2.5,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2025H1,3.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2024H1,-2.2,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2025Q2,2.3,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2024Q2,0.2,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2025H1,4.9,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2024H1,3.4,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2025Q2,7.5,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2024Q2,-2.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2025H1,7.3,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2024H1,-1.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2025Q2,442.4,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2024Q2,336.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2025H1,733.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2024H1,538.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2025Q2,421.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2024Q2,264.7,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2025H1,686.5,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2024H1,251.7,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2025Q2,324.2,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2024Q2,178.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2025H1,488.7,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2024H1,172.2,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2025Q2,0.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2024Q2,1.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2025H1,0.0,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2024H1,1.1,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2025Q2,21.3,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2024Q2,44.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2025H1,46.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2024H1,83.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2025Q2,96.9,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2024Q2,86.6,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2025H1,197.8,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2024H1,79.5,USD_m,vrt_q2_2025,reported_gaap,PDF p6: income statement,
+gaap_eps,2025Q2,0.83,USD_per_share,vrt_q2_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2024Q2,0.46,USD_per_share,vrt_q2_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2025H1,1.25,USD_per_share,vrt_q2_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2024H1,0.44,USD_per_share,vrt_q2_2025,reported_gaap,PDF p6: diluted EPS,
+diluted_shares,2025Q2,389.846827,million_shares,vrt_q2_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2024Q2,384.488069,million_shares,vrt_q2_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2025H1,389.977516,million_shares,vrt_q2_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2024H1,387.001428,million_shares,vrt_q2_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+cf_depreciation,2025Q2,23.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2024Q2,20.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2025H1,46.4,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2024H1,39.9,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2025Q2,49.8,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2024Q2,48.3,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2025H1,98.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2024H1,97.2,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2025Q2,-10.2,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2024Q2,4.8,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2025H1,23.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2024H1,-2.8,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2025Q2,2.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2024Q2,2.0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2025H1,4.3,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2024H1,4.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2025Q2,13.3,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2024Q2,8.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2025H1,24.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2024H1,17.7,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2025Q2,-90.4,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2024Q2,96.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2025H1,-95.2,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2024H1,-3.6,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_other_noncash,2025Q2,10.6,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2024Q2,-1.8,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2025H1,35.9,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2024H1,-7.7,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2025Q2,-462.4,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2024Q2,-125.0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2025H1,-380.8,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2024H1,-115.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2025Q2,-8.9,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2024Q2,-117.6,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2025H1,-137.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2024H1,-224.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2025Q2,5.6,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2024Q2,0.8,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2025H1,-23.9,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2024H1,-30.9,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2025Q2,183.0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2024Q2,120.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2025H1,269.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2024H1,130.3,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2025Q2,148.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2024Q2,154.7,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2025H1,171.5,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2024H1,254.7,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2025Q2,36.3,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2024Q2,60.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2025H1,-43.3,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2024H1,-8.4,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2025Q2,7.9,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2024Q2,2.6,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2025H1,49.3,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2024H1,-10.1,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2025Q2,0.0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2024Q2,25.4,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2025H1,0.0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2024H1,202.0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2025Q2,0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2024Q2,0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2025H1,0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2024H1,0,USD_m,vrt_q2_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cfo,2025Q2,322.9,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+cfo,2024Q2,381.5,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+cfo,2025H1,626.2,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+cfo,2024H1,519.0,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+capex,2025Q2,45.0,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2024Q2,34.1,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2025H1,81.5,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2024H1,69.9,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2025Q2,0.9,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2024Q2,10.9,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2025H1,3.2,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2024H1,11.6,USD_m,vrt_q2_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+adjusted_fcf,2025Q2,277.0,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2024Q2,336.5,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2025H1,541.5,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2024H1,437.5,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2025Q2,489.3,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2024Q2,381.8,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2025H1,826.0,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2024H1,630.4,USD_m,vrt_q2_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_net_interest,2025Q2,21.3,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2025Q2,96.9,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2025Q2,371.1,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2025Q2,0.95,USD_per_share,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2024Q2,44.8,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2024Q2,77.5,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2024Q2,258.4,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2024Q2,0.67,USD_per_share,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2025H1,46.6,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2025H1,158.3,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2025H1,621.1,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2025H1,1.59,USD_per_share,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2024H1,83.8,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2024H1,118.3,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2024H1,427.2,USD_m,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2024H1,1.1,USD_per_share,vrt_q2_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+revenue_products,2025Q3,2214.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2024Q3,1653.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2025YTDQ3,6030.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2024YTDQ3,4479.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2025Q3,461.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2024Q3,419.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2025YTDQ3,1319.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2024YTDQ3,1186.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue,2025Q3,2675.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue,2024Q3,2073.5,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue,2025YTDQ3,7349.9,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+revenue,2024YTDQ3,5665.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2025Q3,1398.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2024Q3,1066.3,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2025YTDQ3,3980.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2024YTDQ3,2875.6,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2025Q3,266.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2024Q3,250.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2025YTDQ3,775.3,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2024YTDQ3,725.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs,2025Q3,1665.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs,2024Q3,1317.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs,2025YTDQ3,4756.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+cogs,2024YTDQ3,3601.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+sga,2025Q3,414.3,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+sga,2024Q3,334.6,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+sga,2025YTDQ3,1156.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+sga,2024YTDQ3,1012.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2025Q3,48.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2024Q3,45.3,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2025YTDQ3,141.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2024YTDQ3,137.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2025Q3,30.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2024Q3,6.3,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2025YTDQ3,33.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2024YTDQ3,4.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2025Q3,0.9,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2024Q3,5.3,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2025YTDQ3,5.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2024YTDQ3,8.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2025Q3,-0.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2024Q3,-6.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2025YTDQ3,7.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2024YTDQ3,-8.5,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2025Q3,516.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2024Q3,371.6,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2025YTDQ3,1249.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2024YTDQ3,910.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2025Q3,492.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2024Q3,268.5,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2025YTDQ3,1178.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2024YTDQ3,520.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2025Q3,398.5,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2024Q3,176.6,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2025YTDQ3,887.2,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2024YTDQ3,348.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2025Q3,1.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2024Q3,0.0,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2025YTDQ3,1.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2024YTDQ3,1.1,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2025Q3,22.8,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2024Q3,35.9,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2025YTDQ3,69.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2024YTDQ3,119.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2025Q3,93.7,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2024Q3,91.9,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2025YTDQ3,291.5,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2024YTDQ3,171.4,USD_m,vrt_q3_2025,reported_gaap,PDF p6: income statement,
+gaap_eps,2025Q3,1.02,USD_per_share,vrt_q3_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2024Q3,0.46,USD_per_share,vrt_q3_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2025YTDQ3,2.27,USD_per_share,vrt_q3_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2024YTDQ3,0.9,USD_per_share,vrt_q3_2025,reported_gaap,PDF p6: diluted EPS,
+diluted_shares,2025Q3,390.928669,million_shares,vrt_q3_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2024Q3,384.316065,million_shares,vrt_q3_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2025YTDQ3,390.257902,million_shares,vrt_q3_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2024YTDQ3,386.106229,million_shares,vrt_q3_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+cf_depreciation,2025Q3,24.5,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2024Q3,20.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2025YTDQ3,70.9,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2024YTDQ3,60.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2025Q3,50.9,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2024Q3,48.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2025YTDQ3,149.4,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2024YTDQ3,145.3,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2025Q3,69.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2024Q3,-50.3,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2025YTDQ3,92.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2024YTDQ3,-53.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2025Q3,1.0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2024Q3,1.4,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2025YTDQ3,5.3,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2024YTDQ3,5.5,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2025Q3,14.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2024Q3,8.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2025YTDQ3,38.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2024YTDQ3,25.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2024Q3,72.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2024YTDQ3,69.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_other_noncash,2025Q3,-4.0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2024Q3,30.4,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2025YTDQ3,31.9,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2024YTDQ3,22.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2025Q3,41.0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2024Q3,-75.3,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2025YTDQ3,-339.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2024YTDQ3,-190.4,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2025Q3,-5.6,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2024Q3,-140.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2025YTDQ3,-143.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2024YTDQ3,-364.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2025Q3,-16.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2024Q3,-16.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2025YTDQ3,-40.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2024YTDQ3,-47.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2025Q3,92.6,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2024Q3,128.6,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2025YTDQ3,362.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2024YTDQ3,258.9,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2025Q3,-122.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2024Q3,117.0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2025YTDQ3,49.4,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2024YTDQ3,371.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2024Q3,25.6,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2024YTDQ3,17.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2025Q3,-123.1,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2024Q3,33.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2025YTDQ3,-73.8,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2024YTDQ3,23.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2025Q3,0.0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2024Q3,67.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2025YTDQ3,0.0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2024YTDQ3,269.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2025Q3,0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2024Q3,0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2025YTDQ3,0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2024YTDQ3,0,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cfo,2024Q3,375.1,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+cfo,2024YTDQ3,894.1,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+capex,2025Q3,45.2,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2024Q3,36.4,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2025YTDQ3,126.7,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2024YTDQ3,106.3,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2025Q3,1.5,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2024Q3,2.8,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2025YTDQ3,4.7,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2024YTDQ3,14.4,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+adjusted_fcf,2024Q3,335.9,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2024YTDQ3,773.4,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2025Q3,595.6,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2024Q3,416.9,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2025YTDQ3,1421.6,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2024YTDQ3,1047.3,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_net_interest,2025Q3,16.6,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2025Q3,93.7,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2025Q3,485.3,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2025Q3,1.24,USD_per_share,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2024Q3,35.9,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2024Q3,90.5,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2024Q3,290.5,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2024Q3,0.76,USD_per_share,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2025YTDQ3,63.2,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2025YTDQ3,252.0,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2025YTDQ3,1106.4,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2025YTDQ3,2.83,USD_per_share,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2024YTDQ3,119.7,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2024YTDQ3,208.9,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2024YTDQ3,717.6,USD_m,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2024YTDQ3,1.86,USD_per_share,vrt_q3_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+revenue_products,2025Q4,2360.5,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2024Q4,1914.3,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2025FY,8390.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue_products,2024FY,6393.5,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2025Q4,519.5,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2024Q4,432.1,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2025FY,1839.3,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue_services,2024FY,1618.3,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue,2025Q4,2880.0,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue,2024Q4,2346.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue,2025FY,10229.9,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+revenue,2024FY,8011.8,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2025Q4,1466.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2024Q4,1223.8,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2025FY,5447.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_products,2024FY,4099.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2025Q4,292.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2024Q4,252.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2025FY,1067.5,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs_services,2024FY,978.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs,2025Q4,1758.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs,2024Q4,1476.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs,2025FY,6514.7,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+cogs,2024FY,5077.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+sga,2025Q4,461.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+sga,2024Q4,361.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+sga,2025FY,1617.8,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+sga,2024FY,1374.0,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2025Q4,59.3,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2024Q4,47.1,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2025FY,200.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+intangible_amortization,2024FY,184.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2025Q4,20.8,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2024Q4,1.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2025FY,54.5,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2024FY,5.3,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2025Q4,6.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2024Q4,0.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2025FY,12.0,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2024FY,9.3,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2025Q4,-6.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2024Q4,2.5,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2025FY,0.8,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+other_operating_expense,2024FY,-6.0,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2025Q4,579.9,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2024Q4,457.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2025FY,1829.7,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2024FY,1367.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2025Q4,563.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2024Q4,245.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2025FY,1741.9,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2024FY,765.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2025Q4,445.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2024Q4,147.0,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2025FY,1332.8,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_income,2024FY,495.8,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2025Q4,0.0,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2024Q4,1.3,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2025FY,1.7,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2024FY,2.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2025Q4,16.7,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2024Q4,30.7,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2025FY,86.1,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2024FY,150.4,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2025Q4,117.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2024Q4,98.2,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2025FY,409.1,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2024FY,269.6,USD_m,vrt_q4_2025,reported_gaap,PDF p6: income statement,
+gaap_eps,2025Q4,1.14,USD_per_share,vrt_q4_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2024Q4,0.38,USD_per_share,vrt_q4_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2025FY,3.41,USD_per_share,vrt_q4_2025,reported_gaap,PDF p6: diluted EPS,
+gaap_eps,2024FY,1.28,USD_per_share,vrt_q4_2025,reported_gaap,PDF p6: diluted EPS,
+diluted_shares,2025Q4,391.671334,million_shares,vrt_q4_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2024Q4,386.473586,million_shares,vrt_q4_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2025FY,390.652824,million_shares,vrt_q4_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+diluted_shares,2024FY,386.325058,million_shares,vrt_q4_2025,reported_gaap,PDF p6: diluted weighted-average shares,
+cf_depreciation,2025Q4,26.2,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2024Q4,20.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2025FY,97.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_depreciation,2024FY,81.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2025Q4,62.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2024Q4,50.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2025FY,211.5,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2024FY,195.4,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2025Q4,-69.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2024Q4,-1.4,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2025FY,22.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2024FY,-54.5,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2025Q4,0.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2024Q4,1.5,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2025FY,5.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2024FY,7.0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2025Q4,7.2,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2024Q4,8.8,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2025FY,45.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2024FY,34.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2025Q4,506.0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2024Q4,44.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2025FY,339.3,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2024FY,114.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_other_noncash,2025Q4,26.8,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2024Q4,-26.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2025FY,58.7,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_noncash,2024FY,-3.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2025Q4,-207.7,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2024Q4,-89.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2025FY,-547.5,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2024FY,-280.3,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2025Q4,-21.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2024Q4,-4.5,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2025FY,-164.7,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2024FY,-369.3,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2025Q4,-32.2,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2024Q4,-16.6,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2025FY,-72.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2024FY,-63.7,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2025Q4,19.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2024Q4,84.2,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2025FY,381.2,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2024FY,343.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2025Q4,668.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2024Q4,62.8,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2025FY,717.5,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2024FY,434.5,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2025Q4,73.9,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2024Q4,-10.2,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2025FY,93.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2024FY,7.0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2025Q4,6.4,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2024Q4,19.1,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2025FY,-67.4,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2024FY,42.8,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2025Q4,0.0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2024Q4,180.0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2025FY,0.0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2024FY,449.2,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2025Q4,0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2024Q4,0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2025FY,0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2024FY,0,USD_m,vrt_q4_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cfo,2025Q4,1004.9,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+cfo,2024Q4,425.2,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+cfo,2025FY,2113.8,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+cfo,2024FY,1319.3,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+capex,2025Q4,93.3,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2024Q4,60.7,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2025FY,220.0,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capex,2024FY,167.0,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2025Q4,1.7,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2024Q4,2.7,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2025FY,6.4,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2024FY,17.1,USD_m,vrt_q4_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Capex/software recorded as positive spend.
+adjusted_fcf,2025Q4,909.9,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2024Q4,361.8,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2025FY,1887.4,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2024FY,1135.2,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2025Q4,668.1,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2024Q4,504.3,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2025FY,2089.7,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_operating_profit,2024FY,1551.6,USD_m,vrt_q4_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_net_interest,2025Q4,16.7,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2025Q4,117.6,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2025Q4,533.8,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2025Q4,1.36,USD_per_share,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2024Q4,30.7,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2024Q4,87.8,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2024Q4,384.5,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2024Q4,0.99,USD_per_share,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2025FY,79.9,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2025FY,369.6,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2025FY,1640.2,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2025FY,4.2,USD_per_share,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_interest,2024FY,150.4,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2024FY,296.7,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2024FY,1102.1,USD_m,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2024FY,2.85,USD_per_share,vrt_q4_2025,company_non_gaap,PDF: actual EPS reconciliation tables,
+revenue_products,2026Q1,2135.8,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+revenue_services,2026Q1,513.7,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+revenue,2026Q1,2649.5,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+cogs_products,2026Q1,1348.4,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+cogs_services,2026Q1,301.4,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+cogs,2026Q1,1649.8,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+sga,2026Q1,456.7,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+intangible_amortization,2026Q1,77.6,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+restructuring_costs_gaap,2026Q1,-4.9,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+fx_operating_expense,2026Q1,-1.6,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+other_operating_expense,2026Q1,31.8,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+gaap_operating_profit,2026Q1,440.1,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+gaap_pretax_income,2026Q1,438.3,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+gaap_net_income,2026Q1,390.1,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+debt_extinguishment_loss,2026Q1,6.2,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+gaap_net_interest,2026Q1,-4.4,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+gaap_income_tax,2026Q1,48.2,USD_m,vrt_q1_2026,reported_gaap,PDF p6: income statement,
+gaap_eps,2026Q1,0.99,USD_per_share,vrt_q1_2026,reported_gaap,PDF p6: diluted EPS,
+diluted_shares,2026Q1,392.12817,million_shares,vrt_q1_2026,reported_gaap,PDF p6: diluted weighted-average shares,
+cf_depreciation,2026Q1,27.5,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,
+cf_amortization,2026Q1,80.2,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,
+cf_deferred_taxes,2026Q1,-28.2,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,
+cf_debt_cost_amortization,2026Q1,1.6,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,
+cf_stock_compensation,2026Q1,17.0,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,
+cf_working_capital,2026Q1,227.8,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,
+cf_other_noncash,2026Q1,17.6,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_receivables,2026Q1,-57.7,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_inventory,2026Q1,-384.2,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_other_current_assets,2026Q1,-88.5,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_payables,2026Q1,202.8,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_deferred_revenue,2026Q1,651.2,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_accrued_liabilities,2026Q1,-95.4,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_income_taxes,2026Q1,-0.4,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_warrant_fair_value,2026Q1,0,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_contingent_fair_value,2026Q1,33.2,USD_m,vrt_q1_2026,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cfo,2026Q1,766.8,USD_m,vrt_q1_2026,reported_gaap,PDF p12: non-GAAP reconciliation,
+capex,2026Q1,112.6,USD_m,vrt_q1_2026,reported_gaap,PDF p12: non-GAAP reconciliation,Capex/software recorded as positive spend.
+capitalized_software,2026Q1,1.4,USD_m,vrt_q1_2026,reported_gaap,PDF p12: non-GAAP reconciliation,Capex/software recorded as positive spend.
+adjusted_fcf,2026Q1,652.8,USD_m,vrt_q1_2026,company_non_gaap,PDF p12: non-GAAP reconciliation,
+adjusted_operating_profit,2026Q1,550.9,USD_m,vrt_q1_2026,company_non_gaap,PDF p12: non-GAAP reconciliation,
+adjusted_net_interest,2026Q1,18.5,USD_m,vrt_q1_2026,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_income_tax,2026Q1,73.8,USD_m,vrt_q1_2026,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_net_income,2026Q1,458.6,USD_m,vrt_q1_2026,company_non_gaap,PDF: actual EPS reconciliation tables,
+adjusted_eps,2026Q1,1.17,USD_per_share,vrt_q1_2026,company_non_gaap,PDF: actual EPS reconciliation tables,
+cfo,2025Q3,482.7,USD_m,vrt_q1_2026_presentation,reported_gaap,PDF p18: historical quarterly reconciliation,Latest pre-cutoff published quarterly value. Original release higher by USD26m; explanation unconfirmed.
+adjusted_fcf,2025Q3,436.0,USD_m,vrt_q1_2026_presentation,company_non_gaap,PDF p18: historical quarterly reconciliation,Latest pre-cutoff published quarterly value. Original release higher by USD26m; explanation unconfirmed.
+cf_working_capital,2025Q3,-71.5,USD_m,vrt_q4_2025|vrt_q2_2025,derived_arithmetic,FY25 p8 minus Q4 p8 minus H1 p8,Annual-consistent Q3 inferred; not explicitly republished. USD26m difference sits in accrued liabilities. Cause unconfirmed; full alternative vintage retained.
+cf_accrued_liabilities,2025Q3,62.5,USD_m,vrt_q4_2025|vrt_q2_2025,derived_arithmetic,FY25 p8 minus Q4 p8 minus H1 p8,Annual-consistent Q3 inferred; not explicitly republished. USD26m difference sits in accrued liabilities. Cause unconfirmed; full alternative vintage retained.
+bs_cash,2026Q1,2150.6,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_cash,2025FY,1728.4,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_short_term_investments,2026Q1,349.9,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_short_term_investments,2025FY,99.5,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+inventory,2026Q1,1834.6,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+inventory,2025FY,1456.5,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+other_current_assets,2026Q1,500.8,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+other_current_assets,2025FY,426.1,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_total_current_assets,2026Q1,7984.6,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_total_current_assets,2025FY,6819.5,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_ppe,2026Q1,997.5,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_ppe,2025FY,921.8,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+ap,2026Q1,1951.7,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+ap,2025FY,1756.4,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+deferred_revenue,2026Q1,2461.8,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+deferred_revenue,2025FY,1814.7,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+accrued_expenses,2026Q1,856.2,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+accrued_expenses,2025FY,771.6,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_income_taxes,2026Q1,73.5,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_income_taxes,2025FY,43.4,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_current_debt,2026Q1,0.0,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_current_debt,2025FY,20.9,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_long_term_debt,2026Q1,2922.2,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_long_term_debt,2025FY,2892.1,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_total_assets,2026Q1,13400.1,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_total_assets,2025FY,12212.4,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_total_liabilities,2026Q1,9155.2,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_total_liabilities,2025FY,8271.1,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_equity,2026Q1,4244.9,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+bs_equity,2025FY,3941.3,USD_m,vrt_q1_2026,reported_gaap,PDF p7: balance sheet,
+ar,2026Q1,3148.7,USD_m,vrt_q1_2026,reported_gaap,PDF p7: accounts receivable net,
+ar,2025FY,3109.0,USD_m,vrt_q1_2026,reported_gaap,PDF p7: accounts receivable net,
+gross_profit,2024FY,2934.2,USD_m,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2024FY,19.36643451,percent,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2024H1,1307.6,USD_m,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2024H1,17.55059996,percent,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2024Q1,566.4,USD_m,vrt_q1_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2024Q1,15.16685986,percent,vrt_q1_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2024Q2,741.2,USD_m,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2024Q2,19.55141336,percent,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2024Q3,756.4,USD_m,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2024Q3,20.1061008,percent,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2024Q4,870.2,USD_m,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2024Q4,21.49249915,percent,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2024YTDQ3,2064.0,USD_m,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2024YTDQ3,18.48589685,percent,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2025FY,3715.2,USD_m,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2025FY,20.42737466,percent,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2025H1,1583.1,USD_m,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2025H1,17.67185127,percent,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2025Q1,686.5,USD_m,vrt_q1_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2025Q1,16.53732809,percent,vrt_q1_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2025Q2,896.6,USD_m,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2025Q2,18.54743945,percent,vrt_q2_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2025Q3,1010.7,USD_m,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2025Q3,22.25876373,percent,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2025Q4,1121.4,USD_m,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2025Q4,23.19791667,percent,vrt_q4_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2025YTDQ3,2593.8,USD_m,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2025YTDQ3,19.34175975,percent,vrt_q3_2025,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+gross_profit,2026Q1,999.7,USD_m,vrt_q1_2026,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+adjusted_operating_margin,2026Q1,20.79260238,percent,vrt_q1_2026,derived_arithmetic,Income statement/non-GAAP reconciliation arithmetic,
+guidance_revenue_low,2026Q2,3250,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_revenue_high,2026Q2,3450,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_profit_low,2026Q2,690,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_profit_high,2026Q2,730,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_eps_low,2026Q2,1.37,USD_per_share,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_eps_high,2026Q2,1.43,USD_per_share,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_margin_low,2026Q2,20.7,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_margin_high,2026Q2,21.7,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_organic_growth_low,2026Q2,20,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_organic_growth_high,2026Q2,24,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_revenue_low,2026FY,13500,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_revenue_high,2026FY,14000,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_profit_low,2026FY,3140,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_profit_high,2026FY,3260,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_eps_low,2026FY,6.3,USD_per_share,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_eps_high,2026FY,6.4,USD_per_share,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_margin_low,2026FY,22.8,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_adjusted_operating_margin_high,2026FY,23.8,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_organic_growth_low,2026FY,29,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_organic_growth_high,2026FY,31,percent,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_fcf_low,2026FY,2100,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_fcf_high,2026FY,2300,USD_m,vrt_q1_2026,company_guidance,PDF p2: guidance,
+guidance_reconciliation_adjusted_operating_profit,2026Q2,709.6,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_net_interest,2026Q2,19.8,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_income_tax,2026Q2,142.6,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_net_income,2026Q2,547.2,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_eps,2026Q2,1.4,USD_per_share,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_diluted_shares,2026Q2,392.0,million_shares,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_operating_profit,2026Q2,639.6,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_intangible_amortization,2026Q2,70.0,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_net_income,2026Q2,477.2,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_eps,2026Q2,1.22,USD_per_share,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_operating_profit,2026FY,3200.0,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_net_interest,2026FY,91.3,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_income_tax,2026FY,620.6,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_net_income,2026FY,2488.1,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_adjusted_eps,2026FY,6.35,USD_per_share,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_diluted_shares,2026FY,392.0,million_shares,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_operating_profit,2026FY,2882.6,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_net_interest,2026FY,68.4,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_debt_extinguishment_loss,2026FY,6.2,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_income_tax,2026FY,595.0,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_net_income,2026FY,2213.0,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_gaap_eps,2026FY,5.65,USD_per_share,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_intangible_amortization,2026FY,284.2,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+guidance_reconciliation_contingent_consideration,2026FY,33.2,USD_m,vrt_q1_2026,company_guidance,PDF p14: exact guidance EPS reconciliation,Q2 adjusted EBIT709.6 is reconciliation figure; rounded displayed range midpoint is710.0. Shares392.0 are rounded.
+backlog,2024FY,7200,USD_m,vrt_fy2025_10k,reported_company_kpi,PDF p1/p2: reported backlog,Approximate; not guaranteed deliveries; no opening-cohort shipment disclosure.
+backlog,2025Q1,7900,USD_m,vrt_q1_2025,reported_company_kpi,PDF p1/p2: reported backlog,Approximate; not guaranteed deliveries; no opening-cohort shipment disclosure.
+backlog,2025Q2,8500,USD_m,vrt_q2_2025,reported_company_kpi,PDF p1/p2: reported backlog,Approximate; not guaranteed deliveries; no opening-cohort shipment disclosure.
+backlog,2025Q3,9500,USD_m,vrt_q3_2025,reported_company_kpi,PDF p1/p2: reported backlog,Approximate; not guaranteed deliveries; no opening-cohort shipment disclosure.
+backlog,2025FY,15000,USD_m,vrt_q4_2025,reported_company_kpi,PDF p1/p2: reported backlog,Approximate; not guaranteed deliveries; no opening-cohort shipment disclosure.
+book_to_bill,2025Q1,1.4,x,vrt_q1_2025,reported_company_kpi,PDF p1/p2: order commentary,Approximate ratio; not precise dollar orders.
+book_to_bill,2025Q2,1.2,x,vrt_q2_2025,reported_company_kpi,PDF p1/p2: order commentary,Approximate ratio; not precise dollar orders.
+book_to_bill,2025Q3,1.4,x,vrt_q3_2025,reported_company_kpi,PDF p1/p2: order commentary,Approximate ratio; not precise dollar orders.
+book_to_bill,2025Q4,2.9,x,vrt_q4_2025,reported_company_kpi,PDF p1/p2: order commentary,Approximate ratio; not precise dollar orders.
+guidance_fcf_bridge_adjusted_operating_profit_change,2026FY,1110,USD_m,vrt_q1_2026_presentation,company_guidance,PDF p9: FY2026 guidance bridge,"Approximate management bridge versus FY2025; positive amount, direction specified in metric name; not independent model validation."
+guidance_fcf_bridge_cash_interest_benefit,2026FY,52,USD_m,vrt_q1_2026_presentation,company_guidance,PDF p9: FY2026 guidance bridge,"Approximate management bridge versus FY2025; positive amount, direction specified in metric name; not independent model validation."
+guidance_fcf_bridge_cash_taxes_increase,2026FY,302,USD_m,vrt_q1_2026_presentation,company_guidance,PDF p9: FY2026 guidance bridge,"Approximate management bridge versus FY2025; positive amount, direction specified in metric name; not independent model validation."
+guidance_fcf_bridge_net_capex_increase,2026FY,255,USD_m,vrt_q1_2026_presentation,company_guidance,PDF p9: FY2026 guidance bridge,"Approximate management bridge versus FY2025; positive amount, direction specified in metric name; not independent model validation."
+guidance_fcf_bridge_working_capital_other_cash_use_increase,2026FY,292,USD_m,vrt_q1_2026_presentation,company_guidance,PDF p9: FY2026 guidance bridge,"Approximate management bridge versus FY2025; positive amount, direction specified in metric name; not independent model validation."
+guidance_capex_including_software_low,2026FY,425,USD_m,vrt_fy2025_10k,company_guidance,Form10K p41: Capital Resources and Liquidity,February13 2026 10K guidance; later April22 bridge implies approximately481.4.
+guidance_capex_including_software_high,2026FY,525,USD_m,vrt_fy2025_10k,company_guidance,Form10K p41: Capital Resources and Liquidity,February13 2026 10K guidance; later April22 bridge implies approximately481.4.
+cash_taxes_paid,2025FY,428.2,USD_m,vrt_fy2025_10k,reported_gaap,"PDF p100; 10K p86: Cash Taxes Paid, net refunds","Cash paid, not income-statement expense. Interest disclosure is gross paid; net-interest bridge basis not independently specified."
+cash_taxes_paid,2024FY,272.5,USD_m,vrt_fy2025_10k,reported_gaap,"PDF p100; 10K p86: Cash Taxes Paid, net refunds","Cash paid, not income-statement expense. Interest disclosure is gross paid; net-interest bridge basis not independently specified."
+cash_interest_paid,2025FY,126.7,USD_m,vrt_fy2025_10k,reported_gaap,10K consolidated cashflow statement: Supplemental Disclosures,"Cash paid, not income-statement expense. Interest disclosure is gross paid; net-interest bridge basis not independently specified."
+cash_interest_paid,2024FY,155.5,USD_m,vrt_fy2025_10k,reported_gaap,10K consolidated cashflow statement: Supplemental Disclosures,"Cash paid, not income-statement expense. Interest disclosure is gross paid; net-interest bridge basis not independently specified."
+ending_cash_including_restricted,2025FY,1789.8,USD_m,vrt_fy2025_10k,reported_gaap,"PDF p80; 10K p66: reconciliation of cash, cash equivalents and restricted cash",Cash-flow statement cash total includes restricted cash; not identical to balance-sheet cash and cash equivalents.
+ending_cash_including_restricted,2026Q1,2191.2,USD_m,vrt_q1_2026,reported_gaap,"PDF p8: ending cash, cash equivalents and restricted cash",Cash-flow statement cash total includes restricted cash; not identical to balance-sheet cash and cash equivalents.
+restricted_cash,2025FY,61.4,USD_m,vrt_fy2025_10k,reported_gaap,PDF p80; 10K p66: restricted cash included in other current assets,Included in other current assets; exclude from operating working-capital forecast. Reclassification between cash and restricted cash is not an operating cash outflow.
+restricted_cash,2026Q1,40.6,USD_m,vrt_q1_2026,derived_arithmetic,PDF p8 ending cash including restricted2191.2 minus PDF p7 balance-sheet cash2150.6,Derived total restricted cash; Q1 Form10Q Note8 independently confirms40.6 included in other current assets. Forecast operating OCA excludes this balance; holding restricted cash constant is an analyst assumption.
+contingent_consideration_liability,2026Q1,177.3,USD_m,vrt_q1_2026_10q,reported_gaap,Form10Q Note8: Accrued expenses and other liabilities; official R16.htm,Component of accrued expenses and other liabilities; exclude from ordinary revenue-linked accrued-liability forecast. Holding constant is analyst simplification; future cash settlement not estimated.
+contingent_consideration_liability,2025FY,144.1,USD_m,vrt_q1_2026_10q,reported_gaap,Form10Q Note8: Accrued expenses and other liabilities; official R16.htm,Component of accrued expenses and other liabilities; exclude from ordinary revenue-linked accrued-liability forecast. Holding constant is analyst simplification; future cash settlement not estimated.
+current_operating_lease_liability,2026Q1,72.3,USD_m,vrt_q1_2026_10q,reported_gaap,Form10Q Note8: Accrued expenses and other liabilities; official R16.htm,Component of accrued expenses and other liabilities; exclude from ordinary revenue-linked accrued-liability forecast. Holding constant is analyst simplification; future cash settlement not estimated.
+current_operating_lease_liability,2025FY,69.7,USD_m,vrt_q1_2026_10q,reported_gaap,Form10Q Note8: Accrued expenses and other liabilities; official R16.htm,Component of accrued expenses and other liabilities; exclude from ordinary revenue-linked accrued-liability forecast. Holding constant is analyst simplification; future cash settlement not estimated.
+restructuring_liability,2026Q1,35.3,USD_m,vrt_q1_2026_10q,reported_gaap,Form10Q Note8: Accrued expenses and other liabilities; official R16.htm,Component of accrued expenses and other liabilities; exclude from ordinary revenue-linked accrued-liability forecast. Holding constant is analyst simplification; future cash settlement not estimated.
+restructuring_liability,2025FY,44.2,USD_m,vrt_q1_2026_10q,reported_gaap,Form10Q Note8: Accrued expenses and other liabilities; official R16.htm,Component of accrued expenses and other liabilities; exclude from ordinary revenue-linked accrued-liability forecast. Holding constant is analyst simplification; future cash settlement not estimated.

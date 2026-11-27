@@ -1,0 +1,163 @@
+XML
+27
+R16.htm
+IDEA: XBRL DOCUMENT
+/* Do Not Remove This Comment */
+function toggleNextSibling (e) {
+							if (e.nextSibling.style.display=='none') {
+							e.nextSibling.style.display='block';
+							} else { e.nextSibling.style.display='none'; }
+							}
+v3.26.1
+OTHER FINANCIAL INFORMATION
+3 Months Ended
+Mar. 31, 2026
+Organization, Consolidation and Presentation of Financial Statements [Abstract]
+OTHER FINANCIAL INFORMATION
+(8) OTHER FINANCIAL INFORMATION
+March 31, 2026
+December 31, 2025
+Reconciliation of cash, cash equivalents, and restricted cash
+Cash and cash equivalents
+$
+2,150.6
+$
+1,728.4
+Restricted cash included in other current assets
+40.6
+61.4
+Total cash, cash equivalents, and restricted cash
+$
+2,191.2
+$
+1,789.8
+March 31, 2026
+December 31, 2025
+Inventories
+Finished products
+$
+681.5
+$
+555.4
+Raw materials
+883.6
+680.6
+Work in process
+269.5
+220.5
+Total inventories
+$
+1,834.6
+$
+1,456.5
+March 31, 2026
+December 31, 2025
+Property, plant and equipment, net
+(1)
+Machinery and equipment
+$
+915.5
+$
+874.1
+Buildings
+412.0
+408.7
+Land
+41.3
+42.1
+Construction in progress
+176.6
+123.3
+Property, plant and equipment, at cost
+1,545.4
+1,448.2
+Less: Accumulated depreciation
+(547.9)
+(526.4)
+Property, plant and equipment, net
+$
+997.5
+$
+921.8
+(1)    Property, plant and equipment, net in the United States was $193.5 and $176.5 as of March 31, 2026 and December 31, 2025, respectively.
+March 31, 2026
+December 31, 2025
+Accrued expenses and other liabilities
+Accrued payroll and other employee compensation
+$
+122.3
+$
+173.2
+Contingent consideration liability (see Note 3)
+177.3
+144.1
+Restructuring (see Note 5)
+35.3
+44.2
+Operating lease liabilities
+72.3
+69.7
+Product warranty
+42.8
+43.2
+Other
+406.2
+297.2
+Total
+$
+856.2
+$
+771.6
+Three months ended March 31, 2026
+Three months ended March 31, 2025
+Change in product warranty accrual
+Balance at the beginning of the period
+$
+43.2
+$
+27.5
+Provision charge to expense
+5.9
+7.9
+Paid/utilized
+(6.3)
+(7.0)
+Balance at the end of the period
+$
+42.8
+$
+28.4
+X
+- References
+No definition available.
++ Details
+Name:
+us-gaap_OrganizationConsolidationAndPresentationOfFinancialStatementsAbstract
+Namespace Prefix:
+us-gaap_
+Data Type:
+xbrli:stringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+The entire disclosure for supplemental balance sheet disclosures, including descriptions and amounts for assets, liabilities, and equity.
++ References
+Reference 1: http://www.xbrl.org/2009/role/commonPracticeRef
+-Topic 210
+-Name Accounting Standards Codification
+-Publisher FASB
+-URI https://asc.fasb.org/210/tableOfContent
++ Details
+Name:
+us-gaap_SupplementalBalanceSheetDisclosuresTextBlock
+Namespace Prefix:
+us-gaap_
+Data Type:
+dtr-types:textBlockItemType
+Balance Type:
+na
+Period Type:
+duration

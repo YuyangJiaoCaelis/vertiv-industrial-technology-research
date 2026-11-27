@@ -1,23 +1,17 @@
-# Sources
+# Source map
 
-This project uses only public information. Company materials are treated as the primary evidence base; market-data snapshots are used only for valuation context.
+Information cutoff: **10 June 2026**. Research reconstruction: **27 November 2026**.
 
-| Source ID | Source | Use |
-|---|---|---|
-| `vertiv_2025_annual_report` | Vertiv 2025 Annual Report, fiscal year ended December 31, 2025 | FY2024/FY2025 revenue and regional segment baseline |
-| `vertiv_q4_2025_release` | Vertiv Q4/FY2025 earnings release, February 11, 2026 | FY2025 adjusted operating profit, adjusted margin, backlog, book-to-bill, organic orders |
-| `vertiv_q1_2026_release` | Vertiv Q1 2026 earnings release, April 22, 2026 | Q1 2026 results and updated FY2026 guidance |
-| `yahoo_finance_snapshot` | Yahoo Finance VRT quote page, as of June 9, 2026 | Market capitalization, enterprise value, trailing P/E and forward P/E snapshot |
+| Evidence | Location | Treatment |
+| --- | --- | --- |
+| 2025 quarterly releases, FY2025 Form 10-K and Q1 2026 disclosures | [Source ledger](sources/source_ledger.json) | Publication dates, original URLs and document hashes; local text snapshots retain page markers |
+| Model-ready financial observations | [Financial data](data/source_financials.csv) | Source IDs and locations; reported and derived observations are distinguished |
+| Conflicting disclosure vintages | [Source decisions](sources/source_decisions.json), [alternative values](data/source_financials_alternative_vintages.csv) | Pre-cutoff revisions used where reconciled; original values retained |
+| May investor day | [22 May posted text](sources/thesis/vrt_2026_investor_day_may19_posted_may22.txt) and [issuer presentation](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf) | May 19 event; this posted version predates the cutoff |
+| June 10 regular-session prices | [Selected observations](sources/market/price_evidence.csv), [price and share-count register](sources/market/market_sources.json) | Provider Close; dividend-adjusted Close excluded; last-disclosed ordinary shares used for market-cap proxy |
+| Eaton guidance context | [Official report](https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q1/q1-2026-earnings-complete.pdf), [text extract](sources/market/eaton_q1_2026_earnings_web_extract.txt) | Same-date company-guidance multiple, not a normalised peer set |
+| Analyst choices | [Quarterly assumptions](data/model_assumptions.json), [valuation assumptions](data/valuation_inputs.json) | Cohort delivery, cash balances, long-term growth/margins, exit multiples and return hurdle |
 
-## Source Links
+The public source package stores text snapshots for offline inspection and links to the original official documents. The ledger retains original-document hashes separately from hashes of the published text snapshots. Source publication dates determine eligibility; the November retrieval date does not make later business information eligible.
 
-- Vertiv Q1 2026 earnings release: https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-First-Quarter-with-Diluted-EPS-Growth-of-136-Adjusted-Diluted-EPS-Growth-of-83-Raises-Full-Year-Guidance/default.aspx
-- Vertiv Q4/FY2025 earnings release: https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Fourth-Quarter-with-Organic-Orders-Growth-of-252-and-Diluted-EPS-Growth-of-200-Adjusted-Diluted-EPS-37/default.aspx
-- Vertiv 2025 Annual Report: https://s205.q4cdn.com/554782763/files/doc_financials/2025/ar/Vertiv-2025-Annual-Report.pdf
-- Yahoo Finance VRT quote: https://finance.yahoo.com/quote/VRT/
-
-## Evidence Discipline
-
-- Adjusted operating profit, adjusted margin, adjusted EPS and adjusted free cash flow are non-GAAP company-defined measures.
-- Scenario cases in this project are my own calculations from company guidance and public market data. They are not management guidance, consensus estimates or investment recommendations.
-- The output is a self-directed single-stock analytical note, not personalised investment advice.
+The quarterly engine reproduces the operating assumptions and validates the published text snapshots. Prices and long-term valuation are calculated separately. No licensed consensus estimate is presented as a verified input. The report gives the interpretation and the material simplifications.

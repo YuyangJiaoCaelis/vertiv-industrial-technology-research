@@ -1,0 +1,101 @@
+{
+  "information_cutoff": "2026-06-10",
+  "market_convention": "New York regular-session close; dividend-adjusted close excluded",
+  "reconstructed_on": "2026-11-27",
+  "horizon": "2030-12-31",
+  "holding_years": 4.558521560574949,
+  "market": {
+    "price": 280.98,
+    "peer_price": 375.46,
+    "ordinary_shares": 384.108816,
+    "ordinary_shares_date": "2026-04-20",
+    "cash": 2150.6,
+    "debt": 2922.2,
+    "fy2026_guidance_eps": 6.35,
+    "peer_fy2026_guidance_eps_low": 13.05,
+    "peer_fy2026_guidance_eps_high": 13.5
+  },
+  "company": {
+    "fy2025_revenue": 10229.9,
+    "fy2026_revenue_midpoint": 13750,
+    "organic_cagr_low": 0.2,
+    "organic_cagr_high": 0.22,
+    "operating_margin_target": 0.27,
+    "approximate_2030_revenue": 26000,
+    "fcf_conversion_low": 0.95,
+    "fcf_conversion_high": 1.0,
+    "diluted_shares_2026": 392,
+    "annual_share_dilution": 3,
+    "tax_2027_2030": 0.24
+  },
+  "common": {
+    "growth_years": 5,
+    "dilution_years": 4,
+    "holding_years": 4.558521560574949,
+    "tax_rate": 0.24,
+    "annual_share_dilution": 3,
+    "starting_diluted_shares": 392,
+    "intangible_amortization": 284.2,
+    "net_interest": 91.3,
+    "price_return_hurdle": 0.1
+  },
+  "cases": [
+    {
+      "name": "Research base",
+      "organic_cagr": 0.2,
+      "operating_margin": 0.26,
+      "terminal_pe": 30,
+      "rationale": "Endorse May-reaffirmed FY2026 guide. Underwrite the low end of 2030 growth and a 100bp haircut to the margin target; terminal premium compresses with maturity."
+    },
+    {
+      "name": "Delivery and cash stress",
+      "organic_cagr": 0.15,
+      "operating_margin": 0.23,
+      "terminal_pe": 25,
+      "rationale": "Project slippage and weaker market-share gains reduce growth; operating leverage misses and the growth premium compresses."
+    },
+    {
+      "name": "Faster conversion",
+      "organic_cagr": 0.22,
+      "operating_margin": 0.28,
+      "terminal_pe": 35,
+      "rationale": "Upper-end organic growth, margin beyond the 27%+ target and a persistent growth premium; not a probability estimate."
+    }
+  ],
+  "sources": {
+    "may_investor_day": {
+      "url": "https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf",
+      "event_date": "2026-05-19",
+      "available_version_date": "2026-05-22",
+      "financial_targets_pages": "39,44\u201347",
+      "tax_and_shares_page": 56,
+      "file": "sources/thesis/vrt_2026_investor_day_may19_posted_may22.txt"
+    },
+    "vrt_q1": {
+      "url": "https://s205.q4cdn.com/554782763/files/doc_financials/2026/q1/Vertiv-First-Quarter-2026-Earnings-Release.pdf",
+      "publication_date": "2026-04-22"
+    },
+    "vrt_10q": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026026556/vrt-20260331.htm",
+      "publication_date": "2026-04-22"
+    },
+    "etn_q1": {
+      "url": "https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q1/q1-2026-earnings-complete.pdf",
+      "publication_date": "2026-05-05",
+      "pages": "1\u20132 guidance;7 after-tax adjustments"
+    },
+    "prices": {
+      "url": "https://chartexchange.com/symbol/nyse-vrt/historical/",
+      "peer_url": "https://chartexchange.com/symbol/nyse-etn/historical/",
+      "observation_date": "2026-06-10"
+    }
+  },
+  "interpretations": [
+    "Organic CAGR applied to reported FY2025 sales assumes no additional net acquisition/FX contribution; not a reported future sales bridge.",
+    "24% tax applies to GAAP pretax earnings, then intangible amortization is added back to match the issuer adjusted-earnings convention.",
+    "Flat interest and amortization are simplifications anchored to FY2026; no extra M&A, repurchases or separate retained-cash value is forecast.",
+    "Terminal P/E, 10% price-return hurdle and scenario probabilities (none assigned) are analyst judgments, not consensus or WACC.",
+    "Endpoint price and annualized PRICE return exclude interim dividends. Hurdle-consistent entry price is not a 12-month target or full DCF.",
+    "Market capitalization and EV use last-disclosed shares and March31 cash/debt, so they are dated proxies rather than exact June10 balance-sheet values."
+  ]
+}

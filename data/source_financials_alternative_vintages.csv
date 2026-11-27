@@ -1,0 +1,10 @@
+metric,period,value,unit,source_id,classification,locator,notes
+cfo,2025Q3,508.7,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,Original 2025-10-22 release; superseded by April 2026 presentation p18.
+adjusted_fcf,2025Q3,462.0,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,Original 2025-10-22 release; superseded by April 2026 presentation p18.
+cf_working_capital,2025Q3,-45.5,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_accrued_liabilities,2025Q3,88.5,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cf_working_capital,2025YTDQ3,-140.7,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,
+cf_accrued_liabilities,2025YTDQ3,45.2,USD_m,vrt_q3_2025,reported_gaap,PDF p8: cash-flow statement,"Cash-flow effect, not balance-sheet change."
+cfo,2025YTDQ3,1134.9,USD_m,vrt_q3_2025,reported_gaap,PDF p13: non-GAAP reconciliation,
+adjusted_fcf,2025YTDQ3,1003.5,USD_m,vrt_q3_2025,company_non_gaap,PDF p13: non-GAAP reconciliation,
+gaap_operating_profit,2025Q4,597.9,USD_m,vrt_q1_2026_presentation,source_inconsistency,PDF p18,"Conflicts with release579.9, annual sum and adjusted EBIT bridge. Do not use."
