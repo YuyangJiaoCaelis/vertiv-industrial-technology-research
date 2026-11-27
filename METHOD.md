@@ -18,7 +18,7 @@ python3 -B src/investment_view.py
 python3 -B src/sensitivity.py
 ```
 
-These commands reproduce the quarterly forecasts, valuation cases and one-factor sensitivities in `outputs/`. Financial reconciliation checks run with the models. Local run logs are excluded from version control.
+These commands reproduce the quarterly forecasts, valuation cases and one-factor sensitivities in `outputs/`. Financial reconciliation checks run with the models. Detailed JSON exports and run logs are generated locally and excluded from version control.
 
 ## Update the report
 

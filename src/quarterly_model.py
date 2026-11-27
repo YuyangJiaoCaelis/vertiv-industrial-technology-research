@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import copy
 import csv
-import hashlib
 import json
 import math
 from pathlib import Path
@@ -651,18 +650,13 @@ def validate(financials, calibrated, cases, results):
             0.11,
         ),
     )
-    ledger = json.loads((ROOT / "sources/source_ledger.json").read_text())
+    with (ROOT / "data/source_index.csv").open(encoding="utf-8", newline="") as source:
+        source_index = list(csv.DictReader(source))
     check(
         "All evidence predates information cutoff",
-        all(x["publication_date"] <= CUTOFF for x in ledger),
+        bool(source_index)
+        and all(x["publication_date"] and x["publication_date"] <= CUTOFF for x in source_index),
     )
-    for source in ledger:
-        if source.get("sha256") and source.get("local_file"):
-            check(
-                "Source hash: " + source["source_id"],
-                hashlib.sha256((ROOT / "sources" / source["local_file"]).read_bytes()).hexdigest()
-                == source["sha256"],
-            )
     if any(not x["passed"] for x in checks):
         raise AssertionError([x for x in checks if not x["passed"]])
     return checks

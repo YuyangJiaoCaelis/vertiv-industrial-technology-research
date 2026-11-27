@@ -2,5 +2,5 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-outputs/run_log.json
+outputs/*.json
 outputs/validation_results.txt

@@ -17,4 +17,4 @@ The workbook contains quarterly forecasts, cash sensitivities and valuation scen
 
 Companion research: [Data-centre flexibility economics](https://github.com/YuyangJiaoCaelis/ai-data-centre-grid-monitor).
 
-The revision uses the June information set. The [original research](archive/2026-06-10/README.md) is retained in the archive.
+The revision uses the June information set. The [original research](https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/blob/f6511229c4fd15002dff464ffd1234b8d7e9e64b/archive/2026-06-10/README.md) is preserved in repository history.

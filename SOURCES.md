@@ -1,17 +1,25 @@
-# Source map
+# Sources and accounting choices
 
-Information cutoff: **10 June 2026**. Research reconstruction: **27 November 2026**.
+Information cutoff: **10 June 2026**. Revised **27 November 2026**.
 
-| Evidence | Location | Treatment |
-| --- | --- | --- |
-| 2025 quarterly releases, FY2025 Form 10-K and Q1 2026 disclosures | [Source ledger](sources/source_ledger.json) | Publication dates, original URLs and document hashes; local text snapshots retain page markers |
-| Model-ready financial observations | [Financial data](data/source_financials.csv) | Source IDs and locations; reported and derived observations are distinguished |
-| Conflicting disclosure vintages | [Source decisions](sources/source_decisions.json), [alternative values](data/source_financials_alternative_vintages.csv) | Pre-cutoff revisions used where reconciled; original values retained |
-| May investor day | [22 May posted text](sources/thesis/vrt_2026_investor_day_may19_posted_may22.txt) and [issuer presentation](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf) | May 19 event; this posted version predates the cutoff |
-| June 10 regular-session prices | [Selected observations](sources/market/price_evidence.csv), [price and share-count register](sources/market/market_sources.json) | Provider Close; dividend-adjusted Close excluded; last-disclosed ordinary shares used for market-cap proxy |
-| Eaton guidance context | [Official report](https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q1/q1-2026-earnings-complete.pdf), [text extract](sources/market/eaton_q1_2026_earnings_web_extract.txt) | Same-date company-guidance multiple used as a reference comparison |
-| Analyst choices | [Quarterly assumptions](data/model_assumptions.json), [valuation assumptions](data/valuation_inputs.json) | Cohort delivery, cash balances, long-term growth/margins, exit multiples and return hurdle |
+## Source data
 
-The source package includes text snapshots and links to the original official documents. The ledger records publication dates and hashes for both the original documents and text snapshots. The November revision uses sources published by 10 June 2026.
+The [source index](data/source_index.csv) links each document identifier to its publication date and original company or SEC document. The [financial dataset](data/source_financials.csv) uses those identifiers alongside the period, unit, reporting classification and page locator for each observation. It covers 2025 quarterly results, the FY2025 Form 10-K and Q1 2026 disclosures. The index also includes the May investor presentation and Eaton's Q1 release.
 
-The quarterly model uses issuer disclosures and research assumptions. Valuation inputs use the historical closing price and company guidance. The report explains the assumptions and their effect on the conclusions.
+[Market observations](data/market_prices.csv) record the provider and session date. Valuation uses the 10 June regular-session closes of $280.98 for Vertiv and $375.46 for Eaton, excluding dividend-adjusted prices. Historical pages: [Vertiv](https://chartexchange.com/symbol/nyse-vrt/historical/) and [Eaton](https://chartexchange.com/symbol/nyse-etn/historical/).
+
+Market capitalisation uses 384.108816m ordinary shares outstanding on 20 April, disclosed in the 22 April Form 10-Q. Cash of $2,150.6m and debt of $2,922.2m are March-end balances. These dated balance-sheet inputs are separate from the diluted weighted-average shares used for EPS.
+
+## Accounting choices
+
+| Item | Treatment in the model |
+| --- | --- |
+| Q3 2025 operating cash flow and FCF | Use $482.7m and $436.0m from the 22 April 2026 presentation, p18. The earlier release reported $508.7m and $462.0m. The later values reconcile the quarters to the annual totals; the reason for the $26m revision is not disclosed in the retained evidence. |
+| Q3 working-capital components | Accrued-liability cash flow of $62.5m and total working-capital cash flow of -$71.5m are derived from annual less Q4 and H1 values, and labelled as arithmetic derivations in the dataset. |
+| Q4 2025 GAAP operating profit | Use $579.9m from the Q4 release. It reconciles both to $668.1m adjusted operating profit and the annual GAAP total; the $597.9m figure in the April presentation does not. |
+| Operating cash flow | Start from GAAP earnings and the reported cash-flow reconciliation. Forecast adjusted earnings are bridged to GAAP-equivalent earnings before adding back amortisation. |
+| Working-capital classification | Exclude restricted cash from operating other-current-assets projections. Separate contingent consideration, restructuring and current lease liabilities from sales-linked ordinary accruals; their forecast balances are held constant. |
+
+[Earlier disclosure values](data/source_financials_alternative_vintages.csv) retain the competing observations. [Model notes](METHOD.md) explain the forward assumptions, including cohort delivery, customer advances and valuation.
+
+Full source snapshots and extraction records remain in the [preceding repository version](https://github.com/YuyangJiaoCaelis/vertiv-industrial-technology-research/tree/f6511229c4fd15002dff464ffd1234b8d7e9e64b/sources).
